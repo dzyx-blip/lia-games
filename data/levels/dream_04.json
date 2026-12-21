@@ -1,0 +1,287 @@
+{
+ "id": "dream_04",
+ "name": "Teka-teki Terakhir",
+ "world": "dream",
+ "music": "dream",
+ "background": "castle",
+ "bounds": {
+  "width": 8343,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_dream_04",
+ "quests": [
+  "q_dream_04_star"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 790,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 167,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 1167,
+   "y": 620,
+   "w": 606,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1882,
+   "y": 560,
+   "w": 170,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 2161,
+   "y": 620,
+   "w": 559,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2856,
+   "y": 620,
+   "w": 692,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3681,
+   "y": 620,
+   "w": 1033,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3901,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4081,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4261,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4441,
+   "y": 340,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4847,
+   "y": 620,
+   "w": 733,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 5693,
+   "y": 620,
+   "w": 561,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 6427,
+   "y": 620,
+   "w": 772,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 7343,
+   "y": 620,
+   "w": 1000,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "dream_04_f01",
+   "item": "pink_flower",
+   "x": 180,
+   "y": 575
+  },
+  {
+   "uid": "dream_04_f02",
+   "item": "pink_flower",
+   "x": 420,
+   "y": 575
+  },
+  {
+   "uid": "dream_04_f03",
+   "item": "pink_flower",
+   "x": 1587,
+   "y": 575
+  },
+  {
+   "uid": "dream_04_f04",
+   "item": "pink_flower",
+   "x": 1967,
+   "y": 515
+  },
+  {
+   "uid": "dream_04_f05",
+   "item": "pink_flower",
+   "x": 2341,
+   "y": 575
+  },
+  {
+   "uid": "dream_04_f06",
+   "item": "pink_flower",
+   "x": 3036,
+   "y": 575
+  },
+  {
+   "uid": "dream_04_f07",
+   "item": "pink_flower",
+   "x": 3276,
+   "y": 575
+  },
+  {
+   "uid": "dream_04_f08",
+   "item": "pink_flower",
+   "x": 3976,
+   "y": 505
+  },
+  {
+   "uid": "dream_04_f09",
+   "item": "pink_flower",
+   "x": 4156,
+   "y": 435
+  },
+  {
+   "uid": "dream_04_f10",
+   "item": "pink_flower",
+   "x": 4336,
+   "y": 365
+  },
+  {
+   "uid": "dream_04_star",
+   "item": "star_fragment",
+   "x": 4336,
+   "y": 355
+  },
+  {
+   "uid": "dream_04_heart",
+   "item": "golden_heart",
+   "x": 4516,
+   "y": 285
+  },
+  {
+   "uid": "dream_04_f11",
+   "item": "pink_flower",
+   "x": 5027,
+   "y": 575
+  },
+  {
+   "uid": "dream_04_f12",
+   "item": "pink_flower",
+   "x": 5267,
+   "y": 575
+  },
+  {
+   "uid": "dream_04_f13",
+   "item": "pink_flower",
+   "x": 6113,
+   "y": 575
+  },
+  {
+   "uid": "dream_04_f14",
+   "item": "pink_flower",
+   "x": 6847,
+   "y": 575
+  },
+  {
+   "uid": "dream_04_f15",
+   "item": "pink_flower",
+   "x": 7763,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_dream_04",
+   "type": "keeper",
+   "name": "Penjaga Kastil",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_dream_04"
+    }
+   ]
+  },
+  {
+   "id": "sign_dream_04",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_dream_04"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_dream_04_1",
+   "x": 2271,
+   "y": 620
+  },
+  {
+   "id": "cp_dream_04_2",
+   "x": 3791,
+   "y": 620
+  },
+  {
+   "id": "cp_dream_04_3",
+   "x": 5803,
+   "y": 620
+  },
+  {
+   "id": "cp_dream_04_4",
+   "x": 7443,
+   "y": 620
+  }
+ ],
+ "exit": {
+  "x": 8203,
+  "y": 620,
+  "next": "dream_05"
+ }
+}

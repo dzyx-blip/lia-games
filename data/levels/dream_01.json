@@ -1,0 +1,262 @@
+{
+ "id": "dream_01",
+ "name": "Gerbang Kastil",
+ "world": "dream",
+ "music": "dream",
+ "background": "castle",
+ "bounds": {
+  "width": 7635,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_dream_01",
+ "quests": [
+  "q_dream_01_star"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 895,
+   "y": 620,
+   "w": 523,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1535,
+   "y": 620,
+   "w": 642,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2207,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 233,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 2650,
+   "y": 620,
+   "w": 754,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3550,
+   "y": 620,
+   "w": 992,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3770,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3950,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4130,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4572,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 154,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 4936,
+   "y": 620,
+   "w": 633,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 5599,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 142,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 5951,
+   "y": 620,
+   "w": 560,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 6635,
+   "y": 620,
+   "w": 1000,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "dream_01_f01",
+   "item": "pink_flower",
+   "x": 180,
+   "y": 575
+  },
+  {
+   "uid": "dream_01_f02",
+   "item": "pink_flower",
+   "x": 420,
+   "y": 575
+  },
+  {
+   "uid": "dream_01_f03",
+   "item": "pink_flower",
+   "x": 1715,
+   "y": 575
+  },
+  {
+   "uid": "dream_01_f04",
+   "item": "pink_flower",
+   "x": 1955,
+   "y": 575
+  },
+  {
+   "uid": "dream_01_f05",
+   "item": "pink_flower",
+   "x": 2830,
+   "y": 575
+  },
+  {
+   "uid": "dream_01_f06",
+   "item": "pink_flower",
+   "x": 3070,
+   "y": 575
+  },
+  {
+   "uid": "dream_01_f07",
+   "item": "pink_flower",
+   "x": 3845,
+   "y": 505
+  },
+  {
+   "uid": "dream_01_f08",
+   "item": "pink_flower",
+   "x": 4025,
+   "y": 435
+  },
+  {
+   "uid": "dream_01_star",
+   "item": "star_fragment",
+   "x": 4205,
+   "y": 355
+  },
+  {
+   "uid": "dream_01_f09",
+   "item": "pink_flower",
+   "x": 5116,
+   "y": 575
+  },
+  {
+   "uid": "dream_01_f10",
+   "item": "pink_flower",
+   "x": 6371,
+   "y": 575
+  },
+  {
+   "uid": "dream_01_f11",
+   "item": "pink_flower",
+   "x": 6815,
+   "y": 575
+  },
+  {
+   "uid": "dream_01_f12",
+   "item": "pink_flower",
+   "x": 7055,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_dream_01",
+   "type": "keeper",
+   "name": "Penjaga Kastil",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_dream_01"
+    }
+   ]
+  },
+  {
+   "id": "sign_dream_01",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_dream_01"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_dream_01_1",
+   "x": 1645,
+   "y": 620
+  },
+  {
+   "id": "cp_dream_01_2",
+   "x": 3660,
+   "y": 620
+  },
+  {
+   "id": "cp_dream_01_3",
+   "x": 6061,
+   "y": 620
+  },
+  {
+   "id": "cp_dream_01_4",
+   "x": 6735,
+   "y": 620
+  }
+ ],
+ "exit": {
+  "x": 7495,
+  "y": 620,
+  "next": "dream_02"
+ }
+}

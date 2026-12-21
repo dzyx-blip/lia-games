@@ -1,0 +1,277 @@
+{
+ "id": "whimsy_04",
+ "name": "Peri Pemalu",
+ "world": "whimsy",
+ "music": "whimsy",
+ "background": "forest",
+ "bounds": {
+  "width": 6481,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_whimsy_04",
+ "quests": [
+  "q_whimsy_04_star"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 899,
+   "y": 620,
+   "w": 601,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1585,
+   "y": 560,
+   "w": 170,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 1840,
+   "y": 620,
+   "w": 618,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2572,
+   "y": 620,
+   "w": 964,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2792,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 2972,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3152,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3332,
+   "y": 340,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3647,
+   "y": 560,
+   "w": 170,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3928,
+   "y": 620,
+   "w": 579,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 4621,
+   "y": 620,
+   "w": 720,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 5481,
+   "y": 620,
+   "w": 1000,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "whimsy_04_f01",
+   "item": "pink_flower",
+   "x": 180,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_04_f02",
+   "item": "pink_flower",
+   "x": 420,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_04_f03",
+   "item": "pink_flower",
+   "x": 1079,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_04_f04",
+   "item": "pink_flower",
+   "x": 1319,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_04_f05",
+   "item": "pink_flower",
+   "x": 1670,
+   "y": 515
+  },
+  {
+   "uid": "whimsy_04_f06",
+   "item": "pink_flower",
+   "x": 2020,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_04_f07",
+   "item": "pink_flower",
+   "x": 2260,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_04_f08",
+   "item": "pink_flower",
+   "x": 2867,
+   "y": 505
+  },
+  {
+   "uid": "whimsy_04_f09",
+   "item": "pink_flower",
+   "x": 3047,
+   "y": 435
+  },
+  {
+   "uid": "whimsy_04_f10",
+   "item": "pink_flower",
+   "x": 3227,
+   "y": 365
+  },
+  {
+   "uid": "whimsy_04_star",
+   "item": "star_fragment",
+   "x": 3227,
+   "y": 355
+  },
+  {
+   "uid": "whimsy_04_heart",
+   "item": "golden_heart",
+   "x": 3407,
+   "y": 285
+  },
+  {
+   "uid": "whimsy_04_f11",
+   "item": "pink_flower",
+   "x": 3732,
+   "y": 515
+  },
+  {
+   "uid": "whimsy_04_f12",
+   "item": "pink_flower",
+   "x": 4108,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_04_f13",
+   "item": "pink_flower",
+   "x": 4348,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_04_f14",
+   "item": "pink_flower",
+   "x": 4801,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_04_f15",
+   "item": "pink_flower",
+   "x": 5041,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_04_f16",
+   "item": "pink_flower",
+   "x": 5661,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_04_f17",
+   "item": "pink_flower",
+   "x": 5901,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_whimsy_04",
+   "type": "fairy",
+   "name": "Peri Kecil",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_whimsy_04"
+    }
+   ]
+  },
+  {
+   "id": "sign_whimsy_04",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_whimsy_04"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_whimsy_04_1",
+   "x": 1950,
+   "y": 620
+  },
+  {
+   "id": "cp_whimsy_04_2",
+   "x": 4038,
+   "y": 620
+  },
+  {
+   "id": "cp_whimsy_04_3",
+   "x": 5581,
+   "y": 620
+  }
+ ],
+ "exit": {
+  "x": 6341,
+  "y": 620,
+  "next": "whimsy_05"
+ }
+}

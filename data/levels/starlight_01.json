@@ -1,0 +1,284 @@
+{
+ "id": "starlight_01",
+ "name": "Taman Malam",
+ "world": "starlight",
+ "music": "starlight",
+ "background": "night",
+ "bounds": {
+  "width": 8119,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_starlight_01",
+ "quests": [
+  "q_starlight_01_star"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 920,
+   "y": 620,
+   "w": 1146,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1140,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 1320,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 1500,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 2096,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 253,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 2559,
+   "y": 620,
+   "w": 693,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3414,
+   "y": 620,
+   "w": 555,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 4128,
+   "y": 620,
+   "w": 1067,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 4348,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4528,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4708,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 5332,
+   "y": 620,
+   "w": 522,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 6011,
+   "y": 620,
+   "w": 969,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 6231,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 6411,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 6591,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 7119,
+   "y": 620,
+   "w": 1000,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "starlight_01_f01",
+   "item": "pink_flower",
+   "x": 180,
+   "y": 575
+  },
+  {
+   "uid": "starlight_01_f02",
+   "item": "pink_flower",
+   "x": 420,
+   "y": 575
+  },
+  {
+   "uid": "starlight_01_f03",
+   "item": "pink_flower",
+   "x": 1215,
+   "y": 505
+  },
+  {
+   "uid": "starlight_01_f04",
+   "item": "pink_flower",
+   "x": 1395,
+   "y": 435
+  },
+  {
+   "uid": "starlight_01_f05",
+   "item": "pink_flower",
+   "x": 2739,
+   "y": 575
+  },
+  {
+   "uid": "starlight_01_f06",
+   "item": "pink_flower",
+   "x": 2979,
+   "y": 575
+  },
+  {
+   "uid": "starlight_01_f07",
+   "item": "pink_flower",
+   "x": 3594,
+   "y": 575
+  },
+  {
+   "uid": "starlight_01_f08",
+   "item": "pink_flower",
+   "x": 3834,
+   "y": 575
+  },
+  {
+   "uid": "starlight_01_f09",
+   "item": "pink_flower",
+   "x": 4423,
+   "y": 505
+  },
+  {
+   "uid": "starlight_01_f10",
+   "item": "pink_flower",
+   "x": 4603,
+   "y": 435
+  },
+  {
+   "uid": "starlight_01_star",
+   "item": "star_fragment",
+   "x": 4783,
+   "y": 355
+  },
+  {
+   "uid": "starlight_01_f11",
+   "item": "pink_flower",
+   "x": 6306,
+   "y": 505
+  },
+  {
+   "uid": "starlight_01_f12",
+   "item": "pink_flower",
+   "x": 6486,
+   "y": 435
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_starlight_01",
+   "type": "keeper",
+   "name": "Penjaga Menara",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_starlight_01"
+    }
+   ]
+  },
+  {
+   "id": "sign_starlight_01",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_starlight_01"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_starlight_01_1",
+   "x": 2669,
+   "y": 620
+  },
+  {
+   "id": "cp_starlight_01_2",
+   "x": 4238,
+   "y": 620
+  },
+  {
+   "id": "cp_starlight_01_3",
+   "x": 6121,
+   "y": 620
+  },
+  {
+   "id": "cp_starlight_01_4",
+   "x": 7219,
+   "y": 620
+  }
+ ],
+ "exit": {
+  "x": 7979,
+  "y": 620,
+  "next": "starlight_02"
+ }
+}

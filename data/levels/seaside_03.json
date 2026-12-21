@@ -1,0 +1,253 @@
+{
+ "id": "seaside_03",
+ "name": "Kerang Spesial",
+ "world": "seaside",
+ "music": "seaside",
+ "background": "seaside",
+ "bounds": {
+  "width": 6688,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_seaside_03",
+ "quests": [
+  "q_seaside_03_star"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 914,
+   "y": 620,
+   "w": 701,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1742,
+   "y": 620,
+   "w": 1085,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1962,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 2142,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 2322,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 2982,
+   "y": 620,
+   "w": 1000,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3202,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3382,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3562,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4092,
+   "y": 620,
+   "w": 792,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 5049,
+   "y": 620,
+   "w": 522,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 5688,
+   "y": 620,
+   "w": 1000,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "seaside_03_f01",
+   "item": "pink_flower",
+   "x": 180,
+   "y": 575
+  },
+  {
+   "uid": "seaside_03_f02",
+   "item": "pink_flower",
+   "x": 420,
+   "y": 575
+  },
+  {
+   "uid": "seaside_03_f03",
+   "item": "pink_flower",
+   "x": 1094,
+   "y": 575
+  },
+  {
+   "uid": "seaside_03_f04",
+   "item": "pink_flower",
+   "x": 1334,
+   "y": 575
+  },
+  {
+   "uid": "seaside_03_f05",
+   "item": "pink_flower",
+   "x": 2037,
+   "y": 505
+  },
+  {
+   "uid": "seaside_03_f06",
+   "item": "pink_flower",
+   "x": 2217,
+   "y": 435
+  },
+  {
+   "uid": "seaside_03_f07",
+   "item": "pink_flower",
+   "x": 3277,
+   "y": 505
+  },
+  {
+   "uid": "seaside_03_f08",
+   "item": "pink_flower",
+   "x": 3457,
+   "y": 435
+  },
+  {
+   "uid": "seaside_03_letter",
+   "item": "love_letter",
+   "x": 3457,
+   "y": 425,
+   "on_collect": {
+    "dialogue": "letter_03",
+    "flags": [
+     "letter_03_found"
+    ]
+   }
+  },
+  {
+   "uid": "seaside_03_star",
+   "item": "star_fragment",
+   "x": 3637,
+   "y": 355
+  },
+  {
+   "uid": "seaside_03_f09",
+   "item": "pink_flower",
+   "x": 4752,
+   "y": 575
+  },
+  {
+   "uid": "seaside_03_f10",
+   "item": "pink_flower",
+   "x": 5229,
+   "y": 575
+  },
+  {
+   "uid": "seaside_03_f11",
+   "item": "pink_flower",
+   "x": 5868,
+   "y": 575
+  },
+  {
+   "uid": "seaside_03_f12",
+   "item": "pink_flower",
+   "x": 6108,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_seaside_03",
+   "type": "villager",
+   "name": "Penduduk Desa",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_seaside_03"
+    }
+   ]
+  },
+  {
+   "id": "sign_seaside_03",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_seaside_03"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_seaside_03_1",
+   "x": 1852,
+   "y": 620
+  },
+  {
+   "id": "cp_seaside_03_2",
+   "x": 4202,
+   "y": 620
+  },
+  {
+   "id": "cp_seaside_03_3",
+   "x": 5788,
+   "y": 620
+  }
+ ],
+ "exit": {
+  "x": 6548,
+  "y": 620,
+  "next": "seaside_04"
+ }
+}

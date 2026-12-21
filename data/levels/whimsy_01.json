@@ -1,0 +1,195 @@
+{
+ "id": "whimsy_01",
+ "name": "Hutan Berpendar",
+ "world": "whimsy",
+ "music": "whimsy",
+ "background": "forest",
+ "bounds": {
+  "width": 5415,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_whimsy_01",
+ "quests": [
+  "q_whimsy_01_star"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 886,
+   "y": 620,
+   "w": 540,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1566,
+   "y": 620,
+   "w": 680,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2381,
+   "y": 620,
+   "w": 1083,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2601,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 2781,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 2961,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3612,
+   "y": 620,
+   "w": 693,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 4415,
+   "y": 620,
+   "w": 1000,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "whimsy_01_f01",
+   "item": "pink_flower",
+   "x": 420,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_01_f02",
+   "item": "pink_flower",
+   "x": 1066,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_01_f03",
+   "item": "pink_flower",
+   "x": 1746,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_01_f04",
+   "item": "pink_flower",
+   "x": 1986,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_01_f05",
+   "item": "pink_flower",
+   "x": 2676,
+   "y": 505
+  },
+  {
+   "uid": "whimsy_01_f06",
+   "item": "pink_flower",
+   "x": 2856,
+   "y": 435
+  },
+  {
+   "uid": "whimsy_01_star",
+   "item": "star_fragment",
+   "x": 3036,
+   "y": 355
+  },
+  {
+   "uid": "whimsy_01_f07",
+   "item": "pink_flower",
+   "x": 3792,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_01_f08",
+   "item": "pink_flower",
+   "x": 4595,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_01_f09",
+   "item": "pink_flower",
+   "x": 4835,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_whimsy_01",
+   "type": "fairy",
+   "name": "Peri Kecil",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_whimsy_01"
+    }
+   ]
+  },
+  {
+   "id": "sign_whimsy_01",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_whimsy_01"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_whimsy_01_1",
+   "x": 1676,
+   "y": 620
+  },
+  {
+   "id": "cp_whimsy_01_2",
+   "x": 3722,
+   "y": 620
+  },
+  {
+   "id": "cp_whimsy_01_3",
+   "x": 4515,
+   "y": 620
+  }
+ ],
+ "exit": {
+  "x": 5275,
+  "y": 620,
+  "next": "whimsy_02"
+ }
+}

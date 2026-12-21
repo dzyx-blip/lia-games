@@ -1,0 +1,240 @@
+{
+ "worlds": [
+  {
+   "id": "blossom",
+   "name": "Blossom Meadow",
+   "levels": [
+    "blossom_01",
+    "blossom_02",
+    "blossom_03",
+    "blossom_04",
+    "blossom_05"
+   ],
+   "costume": "flower_girl",
+   "music": "blossom",
+   "background": "meadow"
+  },
+  {
+   "id": "whimsy",
+   "name": "Whimsy Forest",
+   "levels": [
+    "whimsy_01",
+    "whimsy_02",
+    "whimsy_03",
+    "whimsy_04",
+    "whimsy_05"
+   ],
+   "costume": "lavender_dream",
+   "music": "whimsy",
+   "background": "forest"
+  },
+  {
+   "id": "seaside",
+   "name": "Sweet Seaside",
+   "levels": [
+    "seaside_01",
+    "seaside_02",
+    "seaside_03",
+    "seaside_04",
+    "seaside_05"
+   ],
+   "costume": "summer_lia",
+   "music": "seaside",
+   "background": "seaside"
+  },
+  {
+   "id": "cloudy",
+   "name": "Cloudy Paradise",
+   "levels": [
+    "cloudy_01",
+    "cloudy_02",
+    "cloudy_03",
+    "cloudy_04",
+    "cloudy_05"
+   ],
+   "costume": "",
+   "music": "cloudy",
+   "background": "clouds"
+  },
+  {
+   "id": "starlight",
+   "name": "Starlight Garden",
+   "levels": [
+    "starlight_01",
+    "starlight_02",
+    "starlight_03",
+    "starlight_04",
+    "starlight_05"
+   ],
+   "costume": "starry_night",
+   "music": "starlight",
+   "background": "night"
+  },
+  {
+   "id": "dream",
+   "name": "Everlasting Dream",
+   "levels": [
+    "dream_01",
+    "dream_02",
+    "dream_03",
+    "dream_04",
+    "dream_05"
+   ],
+   "costume": "",
+   "music": "dream",
+   "background": "castle"
+  }
+ ],
+ "levels": {
+  "blossom_01": {
+   "name": "Selamat Datang",
+   "world": "blossom",
+   "number": 1
+  },
+  "blossom_02": {
+   "name": "Rumah Kecil",
+   "world": "blossom",
+   "number": 2
+  },
+  "blossom_03": {
+   "name": "Jalan Setapak Bunga",
+   "world": "blossom",
+   "number": 3
+  },
+  "blossom_04": {
+   "name": "Kelinci yang Sibuk",
+   "world": "blossom",
+   "number": 4
+  },
+  "blossom_05": {
+   "name": "Gerbang Taman",
+   "world": "blossom",
+   "number": 5
+  },
+  "whimsy_01": {
+   "name": "Hutan Berpendar",
+   "world": "whimsy",
+   "number": 6
+  },
+  "whimsy_02": {
+   "name": "Jamur Loncat",
+   "world": "whimsy",
+   "number": 7
+  },
+  "whimsy_03": {
+   "name": "Kristal Kecil",
+   "world": "whimsy",
+   "number": 8
+  },
+  "whimsy_04": {
+   "name": "Peri Pemalu",
+   "world": "whimsy",
+   "number": 9
+  },
+  "whimsy_05": {
+   "name": "Pohon Lentera",
+   "world": "whimsy",
+   "number": 10
+  },
+  "seaside_01": {
+   "name": "Desa Pantai",
+   "world": "seaside",
+   "number": 11
+  },
+  "seaside_02": {
+   "name": "Dermaga Goyang",
+   "world": "seaside",
+   "number": 12
+  },
+  "seaside_03": {
+   "name": "Kerang Spesial",
+   "world": "seaside",
+   "number": 13
+  },
+  "seaside_04": {
+   "name": "Pesan dalam Botol",
+   "world": "seaside",
+   "number": 14
+  },
+  "seaside_05": {
+   "name": "Mercusuar",
+   "world": "seaside",
+   "number": 15
+  },
+  "cloudy_01": {
+   "name": "Pulau Awan",
+   "world": "cloudy",
+   "number": 16
+  },
+  "cloudy_02": {
+   "name": "Angin Berputar",
+   "world": "cloudy",
+   "number": 17
+  },
+  "cloudy_03": {
+   "name": "Jembatan Awan",
+   "world": "cloudy",
+   "number": 18
+  },
+  "cloudy_04": {
+   "name": "Ruang Kenangan",
+   "world": "cloudy",
+   "number": 19
+  },
+  "cloudy_05": {
+   "name": "Jalur Bintang",
+   "world": "cloudy",
+   "number": 20
+  },
+  "starlight_01": {
+   "name": "Taman Malam",
+   "world": "starlight",
+   "number": 21
+  },
+  "starlight_02": {
+   "name": "Bunga Bercahaya",
+   "world": "starlight",
+   "number": 22
+  },
+  "starlight_03": {
+   "name": "Tujuh Pecahan",
+   "world": "starlight",
+   "number": 23
+  },
+  "starlight_04": {
+   "name": "Jalan Tersembunyi",
+   "world": "starlight",
+   "number": 24
+  },
+  "starlight_05": {
+   "name": "Menara Bintang",
+   "world": "starlight",
+   "number": 25
+  },
+  "dream_01": {
+   "name": "Gerbang Kastil",
+   "world": "dream",
+   "number": 26
+  },
+  "dream_02": {
+   "name": "Lorong Kenangan",
+   "world": "dream",
+   "number": 27
+  },
+  "dream_03": {
+   "name": "Ruang Rahasia",
+   "world": "dream",
+   "number": 28
+  },
+  "dream_04": {
+   "name": "Teka-teki Terakhir",
+   "world": "dream",
+   "number": 29
+  },
+  "dream_05": {
+   "name": "Dunia untuk Lia",
+   "world": "dream",
+   "number": 30
+  }
+ }
+}

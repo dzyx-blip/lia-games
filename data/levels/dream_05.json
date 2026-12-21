@@ -1,0 +1,343 @@
+{
+ "id": "dream_05",
+ "name": "Dunia untuk Lia",
+ "world": "dream",
+ "music": "dream",
+ "background": "castle",
+ "bounds": {
+  "width": 9140,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_dream_05",
+ "quests": [
+  "q_dream_05_star",
+  "q_dream_05_puzzle"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 790,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 155,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 1155,
+   "y": 620,
+   "w": 535,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1834,
+   "y": 620,
+   "w": 651,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2515,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 182,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 2907,
+   "y": 620,
+   "w": 697,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3731,
+   "y": 620,
+   "w": 1146,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3951,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4131,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4311,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4907,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 154,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 5271,
+   "y": 620,
+   "w": 539,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 5840,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 227,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 6277,
+   "y": 620,
+   "w": 649,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 7037,
+   "y": 620,
+   "w": 606,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 7790,
+   "y": 620,
+   "w": 1350,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "dream_05_f01",
+   "item": "pink_flower",
+   "x": 180,
+   "y": 575
+  },
+  {
+   "uid": "dream_05_f02",
+   "item": "pink_flower",
+   "x": 420,
+   "y": 575
+  },
+  {
+   "uid": "dream_05_f03",
+   "item": "pink_flower",
+   "x": 2014,
+   "y": 575
+  },
+  {
+   "uid": "dream_05_f04",
+   "item": "pink_flower",
+   "x": 3087,
+   "y": 575
+  },
+  {
+   "uid": "dream_05_f05",
+   "item": "pink_flower",
+   "x": 3327,
+   "y": 575
+  },
+  {
+   "uid": "dream_05_f06",
+   "item": "pink_flower",
+   "x": 4026,
+   "y": 505
+  },
+  {
+   "uid": "dream_05_f07",
+   "item": "pink_flower",
+   "x": 4206,
+   "y": 435
+  },
+  {
+   "uid": "dream_05_star",
+   "item": "star_fragment",
+   "x": 4386,
+   "y": 355
+  },
+  {
+   "uid": "dream_05_f08",
+   "item": "pink_flower",
+   "x": 5451,
+   "y": 575
+  },
+  {
+   "uid": "dream_05_f09",
+   "item": "pink_flower",
+   "x": 6697,
+   "y": 575
+  },
+  {
+   "uid": "dream_05_f10",
+   "item": "pink_flower",
+   "x": 7217,
+   "y": 575
+  },
+  {
+   "uid": "dream_05_f11",
+   "item": "pink_flower",
+   "x": 7970,
+   "y": 575
+  },
+  {
+   "uid": "dream_05_f12",
+   "item": "pink_flower",
+   "x": 8210,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_dream_05",
+   "type": "keeper",
+   "name": "Penjaga Kastil",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_dream_05"
+    }
+   ]
+  },
+  {
+   "id": "sign_dream_05",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_dream_05"
+    }
+   ]
+  },
+  {
+   "id": "sign_puz_dream_05",
+   "type": "sign",
+   "name": "Papan",
+   "x": 7930,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "signpuz_dream_05"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_dream_05_1",
+   "x": 1944,
+   "y": 620
+  },
+  {
+   "id": "cp_dream_05_2",
+   "x": 3841,
+   "y": 620
+  },
+  {
+   "id": "cp_dream_05_3",
+   "x": 6387,
+   "y": 620
+  },
+  {
+   "id": "cp_dream_05_4",
+   "x": 7890,
+   "y": 620
+  }
+ ],
+ "puzzle": {
+  "id": "puzzle_dream_05",
+  "order": [
+   "lavender",
+   "yellow",
+   "mint",
+   "pink"
+  ],
+  "solved_flag": "solved_dream_05",
+  "hint_dialogue": "hint_dream_05",
+  "hint_after_fails": 3,
+  "switches": [
+   {
+    "color": "pink",
+    "x": 8090,
+    "y": 620
+   },
+   {
+    "color": "lavender",
+    "x": 8220,
+    "y": 620
+   },
+   {
+    "color": "mint",
+    "x": 8350,
+    "y": 620
+   },
+   {
+    "color": "yellow",
+    "x": 8480,
+    "y": 620
+   }
+  ]
+ },
+ "gates": [
+  {
+   "id": "gate_dream_05",
+   "x": 8650,
+   "y": 420,
+   "w": 36,
+   "h": 200,
+   "opens_on_flag": "solved_dream_05"
+  }
+ ],
+ "exit": {
+  "x": 9000,
+  "y": 620,
+  "next": "ending",
+  "requires_flags": [
+   "solved_dream_05"
+  ],
+  "locked_dialogue": "gate_locked",
+  "requires_items": {
+   "star_fragment": 25
+  }
+ }
+}

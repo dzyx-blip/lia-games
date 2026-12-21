@@ -1,0 +1,279 @@
+{
+ "id": "blossom_05",
+ "name": "Gerbang Taman",
+ "world": "blossom",
+ "music": "blossom",
+ "background": "meadow",
+ "bounds": {
+  "width": 6932,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_blossom_05",
+ "quests": [
+  "q_blossom_05_star",
+  "q_blossom_05_puzzle"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 885,
+   "y": 620,
+   "w": 727,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1733,
+   "y": 620,
+   "w": 775,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2619,
+   "y": 620,
+   "w": 985,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2839,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3019,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3199,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3729,
+   "y": 620,
+   "w": 777,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 4601,
+   "y": 560,
+   "w": 170,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4867,
+   "y": 620,
+   "w": 589,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 5582,
+   "y": 620,
+   "w": 1350,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "blossom_05_f01",
+   "item": "pink_flower",
+   "x": 420,
+   "y": 575
+  },
+  {
+   "uid": "blossom_05_f02",
+   "item": "pink_flower",
+   "x": 1065,
+   "y": 575
+  },
+  {
+   "uid": "blossom_05_f03",
+   "item": "pink_flower",
+   "x": 1913,
+   "y": 575
+  },
+  {
+   "uid": "blossom_05_f04",
+   "item": "pink_flower",
+   "x": 2914,
+   "y": 505
+  },
+  {
+   "uid": "blossom_05_f05",
+   "item": "pink_flower",
+   "x": 3094,
+   "y": 435
+  },
+  {
+   "uid": "blossom_05_star",
+   "item": "star_fragment",
+   "x": 3274,
+   "y": 355
+  },
+  {
+   "uid": "blossom_05_f06",
+   "item": "pink_flower",
+   "x": 3909,
+   "y": 575
+  },
+  {
+   "uid": "blossom_05_f07",
+   "item": "pink_flower",
+   "x": 4686,
+   "y": 515
+  },
+  {
+   "uid": "blossom_05_f08",
+   "item": "pink_flower",
+   "x": 5047,
+   "y": 575
+  },
+  {
+   "uid": "blossom_05_f09",
+   "item": "pink_flower",
+   "x": 5287,
+   "y": 575
+  },
+  {
+   "uid": "blossom_05_f10",
+   "item": "pink_flower",
+   "x": 5762,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_blossom_05",
+   "type": "rabbit",
+   "name": "Kelinci Kecil",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_blossom_05"
+    }
+   ]
+  },
+  {
+   "id": "sign_blossom_05",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_blossom_05"
+    }
+   ]
+  },
+  {
+   "id": "sign_puz_blossom_05",
+   "type": "sign",
+   "name": "Papan",
+   "x": 5722,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "signpuz_blossom_05"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_blossom_05_1",
+   "x": 1843,
+   "y": 620
+  },
+  {
+   "id": "cp_blossom_05_2",
+   "x": 3839,
+   "y": 620
+  },
+  {
+   "id": "cp_blossom_05_3",
+   "x": 5682,
+   "y": 620
+  }
+ ],
+ "puzzle": {
+  "id": "puzzle_blossom_05",
+  "order": [
+   "lavender",
+   "mint",
+   "pink",
+   "yellow"
+  ],
+  "solved_flag": "solved_blossom_05",
+  "hint_dialogue": "hint_blossom_05",
+  "hint_after_fails": 3,
+  "switches": [
+   {
+    "color": "mint",
+    "x": 5882,
+    "y": 620
+   },
+   {
+    "color": "pink",
+    "x": 6012,
+    "y": 620
+   },
+   {
+    "color": "yellow",
+    "x": 6142,
+    "y": 620
+   },
+   {
+    "color": "lavender",
+    "x": 6272,
+    "y": 620
+   }
+  ]
+ },
+ "gates": [
+  {
+   "id": "gate_blossom_05",
+   "x": 6442,
+   "y": 420,
+   "w": 36,
+   "h": 200,
+   "opens_on_flag": "solved_blossom_05"
+  }
+ ],
+ "exit": {
+  "x": 6792,
+  "y": 620,
+  "next": "whimsy_01",
+  "requires_flags": [
+   "solved_blossom_05"
+  ],
+  "locked_dialogue": "gate_locked",
+  "requires_items": {
+   "star_fragment": 4
+  }
+ }
+}

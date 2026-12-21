@@ -1,0 +1,286 @@
+{
+ "id": "starlight_02",
+ "name": "Bunga Bercahaya",
+ "world": "starlight",
+ "music": "starlight",
+ "background": "night",
+ "bounds": {
+  "width": 7942,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_starlight_02",
+ "quests": [
+  "q_starlight_02_star"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 901,
+   "y": 560,
+   "w": 170,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 1212,
+   "y": 620,
+   "w": 703,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2040,
+   "y": 620,
+   "w": 546,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2704,
+   "y": 560,
+   "w": 170,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 2993,
+   "y": 620,
+   "w": 615,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3782,
+   "y": 620,
+   "w": 1127,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 4002,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4182,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4362,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 5032,
+   "y": 620,
+   "w": 593,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 5655,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 149,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 6014,
+   "y": 620,
+   "w": 784,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 6942,
+   "y": 620,
+   "w": 1000,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "starlight_02_f01",
+   "item": "pink_flower",
+   "x": 420,
+   "y": 575
+  },
+  {
+   "uid": "starlight_02_f02",
+   "item": "pink_flower",
+   "x": 986,
+   "y": 515
+  },
+  {
+   "uid": "starlight_02_f03",
+   "item": "pink_flower",
+   "x": 1392,
+   "y": 575
+  },
+  {
+   "uid": "starlight_02_f04",
+   "item": "pink_flower",
+   "x": 1632,
+   "y": 575
+  },
+  {
+   "uid": "starlight_02_f05",
+   "item": "pink_flower",
+   "x": 2220,
+   "y": 575
+  },
+  {
+   "uid": "starlight_02_f06",
+   "item": "pink_flower",
+   "x": 2460,
+   "y": 575
+  },
+  {
+   "uid": "starlight_02_f07",
+   "item": "pink_flower",
+   "x": 2789,
+   "y": 515
+  },
+  {
+   "uid": "starlight_02_f08",
+   "item": "pink_flower",
+   "x": 3413,
+   "y": 575
+  },
+  {
+   "uid": "starlight_02_f09",
+   "item": "pink_flower",
+   "x": 4077,
+   "y": 505
+  },
+  {
+   "uid": "starlight_02_f10",
+   "item": "pink_flower",
+   "x": 4257,
+   "y": 435
+  },
+  {
+   "uid": "starlight_02_star",
+   "item": "star_fragment",
+   "x": 4437,
+   "y": 355
+  },
+  {
+   "uid": "starlight_02_f11",
+   "item": "pink_flower",
+   "x": 5212,
+   "y": 575
+  },
+  {
+   "uid": "starlight_02_f12",
+   "item": "pink_flower",
+   "x": 6194,
+   "y": 575
+  },
+  {
+   "uid": "starlight_02_f13",
+   "item": "pink_flower",
+   "x": 6434,
+   "y": 575
+  },
+  {
+   "uid": "starlight_02_f14",
+   "item": "pink_flower",
+   "x": 6674,
+   "y": 575
+  },
+  {
+   "uid": "starlight_02_f15",
+   "item": "pink_flower",
+   "x": 7122,
+   "y": 575
+  },
+  {
+   "uid": "starlight_02_f16",
+   "item": "pink_flower",
+   "x": 7362,
+   "y": 575
+  },
+  {
+   "uid": "starlight_02_memory",
+   "item": "memory_piece",
+   "x": 7262,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_starlight_02",
+   "type": "keeper",
+   "name": "Penjaga Menara",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_starlight_02"
+    }
+   ]
+  },
+  {
+   "id": "sign_starlight_02",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_starlight_02"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_starlight_02_1",
+   "x": 2150,
+   "y": 620
+  },
+  {
+   "id": "cp_starlight_02_2",
+   "x": 3892,
+   "y": 620
+  },
+  {
+   "id": "cp_starlight_02_3",
+   "x": 6124,
+   "y": 620
+  },
+  {
+   "id": "cp_starlight_02_4",
+   "x": 7042,
+   "y": 620
+  }
+ ],
+ "exit": {
+  "x": 7802,
+  "y": 620,
+  "next": "starlight_03"
+ }
+}

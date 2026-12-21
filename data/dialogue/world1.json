@@ -1,0 +1,66 @@
+{
+  "w1_intro": {"lines": [
+    {"speaker": "", "text": "Lia membuka mata. Angin lembut membawa aroma bunga, dan langit pink terbentang di atasnya."},
+    {"speaker": "Lia", "text": "Eh? Ini di mana...? Kok semuanya serba pink dan lucu?"},
+    {"speaker": "Lia", "text": "Tas hatiku ikut terbawa. Syukurlah. Ayo jalan-jalan dulu!"}
+  ]},
+  "sign_move": {"lines": [
+    {"speaker": "Papan", "text": "Tombol panah untuk berjalan. Tombol Lompat untuk melompat. Tombol Aksi untuk bicara dan mengambil barang."},
+    {"speaker": "Papan", "text": "Tahan Lompat lebih lama supaya lompatannya lebih tinggi. Selamat berpetualang!"}
+  ]},
+  "mochi_intro": {"lines": [
+    {"speaker": "Mochi", "text": "Halo, Lia! Aku Mochi, penjaga Padang Blossom."},
+    {"speaker": "Lia", "text": "Kamu kenal namaku?"},
+    {"speaker": "Mochi", "text": "Semua orang di sini kenal kamu. Surat pink itu sudah lama menunggumu."},
+    {"speaker": "Mochi", "text": "Tolong kumpulkan 10 bunga pink untukku, ya. Bunga-bunganya kabur gara-gara angin bersin tadi pagi."},
+    {"speaker": "Lia", "text": "Bunga bisa kabur?"},
+    {"speaker": "Mochi", "text": "Di sini bisa. Cari di atas platform kecil juga, mereka suka bersembunyi di tempat tinggi."}
+  ]},
+  "mochi_waiting": {"lines": [
+    {"speaker": "Mochi", "text": "Bunganya belum sepuluh, Lia. Coba cek platform-platform kecil itu!"}
+  ]},
+  "mochi_thanks": {"lines": [
+    {"speaker": "Mochi", "text": "Sepuluh bunga! Kamu hebat sekali!"},
+    {"speaker": "Mochi", "text": "Sebagai tanda terima kasih, ini petunjuknya: gerbang taman hanya terbuka kalau tiga bunga ajaib ditekan sesuai urutan di papan."},
+    {"speaker": "Mochi", "text": "Katanya, yang membuat teka-teki itu orangnya iseng banget."},
+    {"speaker": "Lia", "text": "Hehe, aku jadi penasaran siapa orangnya."}
+  ]},
+  "mochi_after": {"lines": [
+    {"speaker": "Mochi", "text": "Semoga perjalananmu menyenangkan! Aku mau tidur siang di sini."}
+  ]},
+  "letter_01": {"lines": [
+    {"speaker": "", "text": "Sebuah surat berwarna pink tergeletak di antara bunga. Lia membukanya pelan-pelan."},
+    {"speaker": "Surat", "text": "Untuk Lia. Kalau kamu membaca ini, berarti kamu sudah menemukan dunia kecil ini."},
+    {"speaker": "Surat", "text": "Aku menyiapkannya diam-diam. Jangan tanya siapa dulu, ya. Dari seseorang yang suka melihat kamu tertawa."},
+    {"speaker": "Surat", "text": "P.S. Kalau ada yang terasa aneh, itu bukan bug. Itu fitur."},
+    {"speaker": "Lia", "text": "Siapa sih kamu... Tapi aku suka suratnya."}
+  ]},
+  "sign_jump": {"lines": [
+    {"speaker": "Papan", "text": "Awas, jurang kecil di depan! Ambil ancang-ancang, lalu lompat tepat di ujung."},
+    {"speaker": "Papan", "text": "Kalau jatuh, tenang saja. Lia akan kembali ke titik terakhir. Tidak ada yang kena marah di sini."}
+  ]},
+  "sign_puzzle": {"lines": [
+    {"speaker": "Papan", "text": "Urutan bunga ajaib: Pink dulu, lalu Lavender, terakhir Kuning."},
+    {"speaker": "Papan", "text": "Kalau salah urutan, bunganya ngambek dan mulai dari awal."}
+  ]},
+  "puzzle_hint": {"lines": [
+    {"speaker": "", "text": "Seekor burung kecil hinggap, lalu berkicau pelan..."},
+    {"speaker": "Burung", "text": "Pink... Lavender... Kuning. Pink, Lavender, Kuning!"},
+    {"speaker": "Lia", "text": "Terima kasih, burung baik hati!"}
+  ]},
+  "gate_locked": {"lines": [
+    {"speaker": "Lia", "text": "Gerbangnya terkunci rapat oleh sulur mawar. Pasti ada cara membukanya."}
+  ]},
+  "w1_l2_intro": {"lines": [
+    {"speaker": "", "text": "Di kejauhan, sebuah rumah kecil beratap pink mengintip dari balik bukit."},
+    {"speaker": "Lia", "text": "Ada rumah! Semoga ada yang mau menawarkan teh."}
+  ]},
+  "little_house": {"lines": [
+    {"speaker": "", "text": "Rumah kecil itu kosong, tapi di meja ada secangkir teh hangat dan sepotong kue."},
+    {"speaker": "Lia", "text": "Masih hangat... Siapa yang menyiapkan ini?"},
+    {"speaker": "Lia", "text": "Ya sudah, aku makan dulu. Rezeki jangan ditolak."}
+  ]},
+  "gate_locked_house": {"lines": [
+    {"speaker": "Lia", "text": "Aku harus lihat rumah kecil itu dulu. Rasanya ada sesuatu di sana."}
+  ]}
+}

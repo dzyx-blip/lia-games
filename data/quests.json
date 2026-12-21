@@ -1,0 +1,438 @@
+{
+ "q_w1_mochi": {
+  "title": "Penjaga Padang",
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "mochi",
+    "count": 1,
+    "text": "Bicara dengan Mochi"
+   },
+   {
+    "type": "collect",
+    "target": "pink_flower",
+    "count": 10,
+    "text": "Kumpulkan bunga pink"
+   },
+   {
+    "type": "flag",
+    "target": "mochi_helped",
+    "count": 1,
+    "text": "Kembali ke Mochi"
+   }
+  ]
+ },
+ "q_w1_letter": {
+  "title": "Surat Pertama",
+  "objectives": [
+   {
+    "type": "flag",
+    "target": "letter_1_found",
+    "count": 1,
+    "text": "Temukan surat pertama"
+   }
+  ]
+ },
+ "q_w1_gate": {
+  "title": "Gerbang Taman",
+  "objectives": [
+   {
+    "type": "flag",
+    "target": "garden_gate_open",
+    "count": 1,
+    "text": "Buka gerbang taman"
+   }
+  ]
+ },
+ "q_w1_l2": {
+  "title": "Rumah Kecil",
+  "objectives": [
+   {
+    "type": "flag",
+    "target": "little_house_found",
+    "count": 1,
+    "text": "Temukan rumah kecil"
+   },
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_blossom_03_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_blossom_04_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_blossom_05_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_blossom_05_puzzle": {
+  "title": "Teka-teki Besar",
+  "objectives": [
+   {
+    "type": "flag",
+    "target": "solved_blossom_05",
+    "count": 1,
+    "text": "Selesaikan teka-teki besar"
+   }
+  ]
+ },
+ "q_whimsy_01_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_whimsy_02_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_whimsy_03_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_whimsy_04_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_whimsy_05_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_whimsy_05_puzzle": {
+  "title": "Teka-teki Besar",
+  "objectives": [
+   {
+    "type": "flag",
+    "target": "solved_whimsy_05",
+    "count": 1,
+    "text": "Selesaikan teka-teki besar"
+   }
+  ]
+ },
+ "q_seaside_01_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_seaside_02_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_seaside_03_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_seaside_04_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_seaside_05_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_seaside_05_puzzle": {
+  "title": "Teka-teki Besar",
+  "objectives": [
+   {
+    "type": "flag",
+    "target": "solved_seaside_05",
+    "count": 1,
+    "text": "Selesaikan teka-teki besar"
+   }
+  ]
+ },
+ "q_cloudy_01_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_cloudy_02_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_cloudy_03_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_cloudy_04_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_cloudy_05_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_cloudy_05_puzzle": {
+  "title": "Teka-teki Besar",
+  "objectives": [
+   {
+    "type": "flag",
+    "target": "solved_cloudy_05",
+    "count": 1,
+    "text": "Selesaikan teka-teki besar"
+   }
+  ]
+ },
+ "q_starlight_01_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_starlight_02_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_starlight_03_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 3,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_starlight_04_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_starlight_05_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_starlight_05_puzzle": {
+  "title": "Teka-teki Besar",
+  "objectives": [
+   {
+    "type": "flag",
+    "target": "solved_starlight_05",
+    "count": 1,
+    "text": "Selesaikan teka-teki besar"
+   }
+  ]
+ },
+ "q_dream_01_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_dream_02_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_dream_03_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_dream_04_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_dream_05_star": {
+  "title": "Pecahan Bintang",
+  "objectives": [
+   {
+    "type": "collect",
+    "target": "star_fragment",
+    "count": 1,
+    "text": "Ambil pecahan bintang"
+   }
+  ]
+ },
+ "q_dream_05_puzzle": {
+  "title": "Teka-teki Besar",
+  "objectives": [
+   {
+    "type": "flag",
+    "target": "solved_dream_05",
+    "count": 1,
+    "text": "Selesaikan teka-teki besar"
+   }
+  ]
+ }
+}

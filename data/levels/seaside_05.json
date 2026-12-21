@@ -1,0 +1,350 @@
+{
+ "id": "seaside_05",
+ "name": "Mercusuar",
+ "world": "seaside",
+ "music": "seaside",
+ "background": "seaside",
+ "bounds": {
+  "width": 8070,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_seaside_05",
+ "quests": [
+  "q_seaside_05_star",
+  "q_seaside_05_puzzle"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 897,
+   "y": 620,
+   "w": 730,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1744,
+   "y": 620,
+   "w": 596,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2480,
+   "y": 620,
+   "w": 993,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2700,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 2880,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3060,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3625,
+   "y": 620,
+   "w": 1062,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3845,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4025,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4205,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4825,
+   "y": 620,
+   "w": 525,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 5474,
+   "y": 620,
+   "w": 1130,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 5694,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 5874,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 6054,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 6720,
+   "y": 620,
+   "w": 1350,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "seaside_05_f01",
+   "item": "pink_flower",
+   "x": 180,
+   "y": 575
+  },
+  {
+   "uid": "seaside_05_f02",
+   "item": "pink_flower",
+   "x": 1077,
+   "y": 575
+  },
+  {
+   "uid": "seaside_05_f03",
+   "item": "pink_flower",
+   "x": 1317,
+   "y": 575
+  },
+  {
+   "uid": "seaside_05_f04",
+   "item": "pink_flower",
+   "x": 1924,
+   "y": 575
+  },
+  {
+   "uid": "seaside_05_f05",
+   "item": "pink_flower",
+   "x": 2164,
+   "y": 575
+  },
+  {
+   "uid": "seaside_05_f06",
+   "item": "pink_flower",
+   "x": 2775,
+   "y": 505
+  },
+  {
+   "uid": "seaside_05_f07",
+   "item": "pink_flower",
+   "x": 2955,
+   "y": 435
+  },
+  {
+   "uid": "seaside_05_f08",
+   "item": "pink_flower",
+   "x": 3920,
+   "y": 505
+  },
+  {
+   "uid": "seaside_05_f09",
+   "item": "pink_flower",
+   "x": 4100,
+   "y": 435
+  },
+  {
+   "uid": "seaside_05_star",
+   "item": "star_fragment",
+   "x": 4280,
+   "y": 355
+  },
+  {
+   "uid": "seaside_05_f10",
+   "item": "pink_flower",
+   "x": 5005,
+   "y": 575
+  },
+  {
+   "uid": "seaside_05_f11",
+   "item": "pink_flower",
+   "x": 5769,
+   "y": 505
+  },
+  {
+   "uid": "seaside_05_f12",
+   "item": "pink_flower",
+   "x": 5949,
+   "y": 435
+  },
+  {
+   "uid": "seaside_05_f13",
+   "item": "pink_flower",
+   "x": 6900,
+   "y": 575
+  },
+  {
+   "uid": "seaside_05_f14",
+   "item": "pink_flower",
+   "x": 7140,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_seaside_05",
+   "type": "villager",
+   "name": "Penduduk Desa",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_seaside_05"
+    }
+   ]
+  },
+  {
+   "id": "sign_seaside_05",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_seaside_05"
+    }
+   ]
+  },
+  {
+   "id": "sign_puz_seaside_05",
+   "type": "sign",
+   "name": "Papan",
+   "x": 6860,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "signpuz_seaside_05"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_seaside_05_1",
+   "x": 1854,
+   "y": 620
+  },
+  {
+   "id": "cp_seaside_05_2",
+   "x": 3735,
+   "y": 620
+  },
+  {
+   "id": "cp_seaside_05_3",
+   "x": 5584,
+   "y": 620
+  },
+  {
+   "id": "cp_seaside_05_4",
+   "x": 6820,
+   "y": 620
+  }
+ ],
+ "puzzle": {
+  "id": "puzzle_seaside_05",
+  "order": [
+   "pink",
+   "lavender",
+   "mint",
+   "yellow"
+  ],
+  "solved_flag": "solved_seaside_05",
+  "hint_dialogue": "hint_seaside_05",
+  "hint_after_fails": 3,
+  "switches": [
+   {
+    "color": "pink",
+    "x": 7020,
+    "y": 620
+   },
+   {
+    "color": "mint",
+    "x": 7150,
+    "y": 620
+   },
+   {
+    "color": "yellow",
+    "x": 7280,
+    "y": 620
+   },
+   {
+    "color": "lavender",
+    "x": 7410,
+    "y": 620
+   }
+  ]
+ },
+ "gates": [
+  {
+   "id": "gate_seaside_05",
+   "x": 7580,
+   "y": 420,
+   "w": 36,
+   "h": 200,
+   "opens_on_flag": "solved_seaside_05"
+  }
+ ],
+ "exit": {
+  "x": 7930,
+  "y": 620,
+  "next": "cloudy_01",
+  "requires_flags": [
+   "solved_seaside_05"
+  ],
+  "locked_dialogue": "gate_locked",
+  "requires_items": {
+   "star_fragment": 12
+  }
+ }
+}

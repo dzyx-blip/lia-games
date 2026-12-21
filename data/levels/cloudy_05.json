@@ -1,0 +1,370 @@
+{
+ "id": "cloudy_05",
+ "name": "Jalur Bintang",
+ "world": "cloudy",
+ "music": "cloudy",
+ "background": "clouds",
+ "bounds": {
+  "width": 8809,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_cloudy_05",
+ "quests": [
+  "q_cloudy_05_star",
+  "q_cloudy_05_puzzle"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 912,
+   "y": 620,
+   "w": 576,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1576,
+   "y": 560,
+   "w": 170,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 1835,
+   "y": 620,
+   "w": 604,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2574,
+   "y": 560,
+   "w": 170,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 2879,
+   "y": 620,
+   "w": 800,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3821,
+   "y": 620,
+   "w": 1092,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 4041,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4221,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4401,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 5067,
+   "y": 620,
+   "w": 1126,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 5287,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 5467,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 5647,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 6369,
+   "y": 620,
+   "w": 972,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 6589,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 6769,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 6949,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 7459,
+   "y": 620,
+   "w": 1350,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "cloudy_05_f01",
+   "item": "pink_flower",
+   "x": 180,
+   "y": 575
+  },
+  {
+   "uid": "cloudy_05_f02",
+   "item": "pink_flower",
+   "x": 420,
+   "y": 575
+  },
+  {
+   "uid": "cloudy_05_f03",
+   "item": "pink_flower",
+   "x": 1092,
+   "y": 575
+  },
+  {
+   "uid": "cloudy_05_f04",
+   "item": "pink_flower",
+   "x": 1332,
+   "y": 575
+  },
+  {
+   "uid": "cloudy_05_f05",
+   "item": "pink_flower",
+   "x": 1661,
+   "y": 515
+  },
+  {
+   "uid": "cloudy_05_f06",
+   "item": "pink_flower",
+   "x": 2255,
+   "y": 575
+  },
+  {
+   "uid": "cloudy_05_f07",
+   "item": "pink_flower",
+   "x": 2659,
+   "y": 515
+  },
+  {
+   "uid": "cloudy_05_f08",
+   "item": "pink_flower",
+   "x": 3299,
+   "y": 575
+  },
+  {
+   "uid": "cloudy_05_f09",
+   "item": "pink_flower",
+   "x": 4116,
+   "y": 505
+  },
+  {
+   "uid": "cloudy_05_f10",
+   "item": "pink_flower",
+   "x": 4296,
+   "y": 435
+  },
+  {
+   "uid": "cloudy_05_star",
+   "item": "star_fragment",
+   "x": 4476,
+   "y": 355
+  },
+  {
+   "uid": "cloudy_05_f11",
+   "item": "pink_flower",
+   "x": 5362,
+   "y": 505
+  },
+  {
+   "uid": "cloudy_05_f12",
+   "item": "pink_flower",
+   "x": 5542,
+   "y": 435
+  },
+  {
+   "uid": "cloudy_05_f13",
+   "item": "pink_flower",
+   "x": 6664,
+   "y": 505
+  },
+  {
+   "uid": "cloudy_05_f14",
+   "item": "pink_flower",
+   "x": 6844,
+   "y": 435
+  },
+  {
+   "uid": "cloudy_05_f15",
+   "item": "pink_flower",
+   "x": 7879,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_cloudy_05",
+   "type": "bird",
+   "name": "Burung Surat",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_cloudy_05"
+    }
+   ]
+  },
+  {
+   "id": "sign_cloudy_05",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_cloudy_05"
+    }
+   ]
+  },
+  {
+   "id": "sign_puz_cloudy_05",
+   "type": "sign",
+   "name": "Papan",
+   "x": 7599,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "signpuz_cloudy_05"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_cloudy_05_1",
+   "x": 1945,
+   "y": 620
+  },
+  {
+   "id": "cp_cloudy_05_2",
+   "x": 3931,
+   "y": 620
+  },
+  {
+   "id": "cp_cloudy_05_3",
+   "x": 6479,
+   "y": 620
+  },
+  {
+   "id": "cp_cloudy_05_4",
+   "x": 7559,
+   "y": 620
+  }
+ ],
+ "puzzle": {
+  "id": "puzzle_cloudy_05",
+  "order": [
+   "yellow",
+   "pink",
+   "mint",
+   "lavender"
+  ],
+  "solved_flag": "solved_cloudy_05",
+  "hint_dialogue": "hint_cloudy_05",
+  "hint_after_fails": 3,
+  "switches": [
+   {
+    "color": "yellow",
+    "x": 7759,
+    "y": 620
+   },
+   {
+    "color": "lavender",
+    "x": 7889,
+    "y": 620
+   },
+   {
+    "color": "pink",
+    "x": 8019,
+    "y": 620
+   },
+   {
+    "color": "mint",
+    "x": 8149,
+    "y": 620
+   }
+  ]
+ },
+ "gates": [
+  {
+   "id": "gate_cloudy_05",
+   "x": 8319,
+   "y": 420,
+   "w": 36,
+   "h": 200,
+   "opens_on_flag": "solved_cloudy_05"
+  }
+ ],
+ "exit": {
+  "x": 8669,
+  "y": 620,
+  "next": "starlight_01",
+  "requires_flags": [
+   "solved_cloudy_05"
+  ],
+  "locked_dialogue": "gate_locked",
+  "requires_items": {
+   "star_fragment": 16
+  }
+ }
+}

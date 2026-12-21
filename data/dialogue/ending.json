@@ -1,0 +1,36 @@
+{
+  "ending_01": {"lines": [
+    {"speaker": "", "text": "Di ujung lorong kastil ada ruangan dengan banyak bingkai kecil. Di tiap bingkai, ada sesuatu yang Lia kenal."},
+    {"speaker": "Lia", "text": "Bunga ini... kucing ini... Eh, ini kan hal-hal yang dulu aku ceritakan!"},
+    {"speaker": "Lia", "text": "Siapa yang membuat semua ini? Pasti penyihir. Atau hantu pecinta bunga!"},
+    {"speaker": "", "text": "Semak di pojok ruangan bergoyang. Krasak, krasak."},
+    {"speaker": "Lia", "text": "Hantunya di semak!"}
+  ]},
+  "ending_02": {"lines": [
+    {"speaker": "{partner}", "text": "Aduh! Bukan hantu! Bukan hantu! Ini aku, {partner}!"},
+    {"speaker": "Lia", "text": "...Kamu?!"},
+    {"speaker": "{partner}", "text": "Rencananya aku keluar dengan keren. Pelan-pelan, ada musik dramatis."},
+    {"speaker": "Lia", "text": "Terus?"},
+    {"speaker": "{partner}", "text": "Kakiku nyangkut akar."},
+    {"speaker": "Lia", "text": "Jadi kamu yang membuat seluruh dunia ini?"},
+    {"speaker": "{partner}", "text": "Iya. Awalnya cuma mau bikin satu bunga. Terus kebablasan jadi tiga puluh level."},
+    {"speaker": "Lia", "text": "Satu bunga jadi tiga puluh level?!"},
+    {"speaker": "{partner}", "text": "Aku bilang kebablasan, kan."}
+  ]},
+  "ending_03": {"lines": [
+    {"speaker": "{partner}", "text": "Aku sudah menyiapkan kalimat romantis. Mau dengar?"},
+    {"speaker": "Lia", "text": "Mau!"},
+    {"speaker": "{partner}", "text": "Dari sekian banyak dunia yang bisa aku ciptakan... eh... duh, lupa lanjutannya."},
+    {"speaker": "Lia", "text": "Hahaha! Ya sudah, lupa juga tidak apa-apa."},
+    {"speaker": "", "text": "Mereka mendongak. Di langit, ada awan besar yang entah mirip hati, entah mirip kentang."},
+    {"speaker": "Lia", "text": "Lihat, awan berbentuk hati!"},
+    {"speaker": "{partner}", "text": "Itu kentang."},
+    {"speaker": "Lia", "text": "Hati."},
+    {"speaker": "{partner}", "text": "Kentang yang punya perasaan."},
+    {"speaker": "", "text": "Keduanya tertawa sampai perut sakit."}
+  ]},
+  "ending_04": {"lines": [
+    {"speaker": "{partner}", "text": "Aku ingat sekarang! Dari sekian banyak dunia yang bisa aku ciptakan, aku memilih membuat satu dunia kecil yang bisa membuatmu bahagia."},
+    {"speaker": "{partner}", "text": "Selamat datang di duniamu, Lia."}
+  ]}
+}

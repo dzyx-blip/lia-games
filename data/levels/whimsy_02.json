@@ -1,0 +1,234 @@
+{
+ "id": "whimsy_02",
+ "name": "Jamur Loncat",
+ "world": "whimsy",
+ "music": "whimsy",
+ "background": "forest",
+ "bounds": {
+  "width": 5928,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_whimsy_02",
+ "quests": [
+  "q_whimsy_02_star"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 905,
+   "y": 620,
+   "w": 1013,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1125,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 1305,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 1485,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 2069,
+   "y": 620,
+   "w": 650,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2859,
+   "y": 620,
+   "w": 1053,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3079,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3259,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3439,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4050,
+   "y": 620,
+   "w": 750,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 4928,
+   "y": 620,
+   "w": 1000,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "whimsy_02_f01",
+   "item": "pink_flower",
+   "x": 180,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_02_f02",
+   "item": "pink_flower",
+   "x": 420,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_02_f03",
+   "item": "pink_flower",
+   "x": 1200,
+   "y": 505
+  },
+  {
+   "uid": "whimsy_02_f04",
+   "item": "pink_flower",
+   "x": 1380,
+   "y": 435
+  },
+  {
+   "uid": "whimsy_02_f05",
+   "item": "pink_flower",
+   "x": 2249,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_02_f06",
+   "item": "pink_flower",
+   "x": 2489,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_02_f07",
+   "item": "pink_flower",
+   "x": 3154,
+   "y": 505
+  },
+  {
+   "uid": "whimsy_02_f08",
+   "item": "pink_flower",
+   "x": 3334,
+   "y": 435
+  },
+  {
+   "uid": "whimsy_02_star",
+   "item": "star_fragment",
+   "x": 3514,
+   "y": 355
+  },
+  {
+   "uid": "whimsy_02_f09",
+   "item": "pink_flower",
+   "x": 4230,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_02_f10",
+   "item": "pink_flower",
+   "x": 4470,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_02_f11",
+   "item": "pink_flower",
+   "x": 5348,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_02_memory",
+   "item": "memory_piece",
+   "x": 5248,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_whimsy_02",
+   "type": "fairy",
+   "name": "Peri Kecil",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_whimsy_02"
+    }
+   ]
+  },
+  {
+   "id": "sign_whimsy_02",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_whimsy_02"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_whimsy_02_1",
+   "x": 2179,
+   "y": 620
+  },
+  {
+   "id": "cp_whimsy_02_2",
+   "x": 4160,
+   "y": 620
+  },
+  {
+   "id": "cp_whimsy_02_3",
+   "x": 5028,
+   "y": 620
+  }
+ ],
+ "exit": {
+  "x": 5788,
+  "y": 620,
+  "next": "whimsy_03"
+ }
+}

@@ -1,0 +1,298 @@
+{
+ "id": "dream_03",
+ "name": "Ruang Rahasia",
+ "world": "dream",
+ "music": "dream",
+ "background": "castle",
+ "bounds": {
+  "width": 8137,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_dream_03",
+ "quests": [
+  "q_dream_03_star"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 790,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 214,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 1214,
+   "y": 620,
+   "w": 554,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1897,
+   "y": 620,
+   "w": 799,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2823,
+   "y": 620,
+   "w": 758,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3757,
+   "y": 620,
+   "w": 1149,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3977,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4157,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4337,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4936,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 190,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 5336,
+   "y": 620,
+   "w": 545,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 5911,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 179,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 6300,
+   "y": 620,
+   "w": 701,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 7137,
+   "y": 620,
+   "w": 1000,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "dream_03_f01",
+   "item": "pink_flower",
+   "x": 180,
+   "y": 575
+  },
+  {
+   "uid": "dream_03_f02",
+   "item": "pink_flower",
+   "x": 420,
+   "y": 575
+  },
+  {
+   "uid": "dream_03_f03",
+   "item": "pink_flower",
+   "x": 1394,
+   "y": 575
+  },
+  {
+   "uid": "dream_03_f04",
+   "item": "pink_flower",
+   "x": 1634,
+   "y": 575
+  },
+  {
+   "uid": "dream_03_f05",
+   "item": "pink_flower",
+   "x": 2077,
+   "y": 575
+  },
+  {
+   "uid": "dream_03_f06",
+   "item": "pink_flower",
+   "x": 2557,
+   "y": 575
+  },
+  {
+   "uid": "dream_03_f07",
+   "item": "pink_flower",
+   "x": 3003,
+   "y": 575
+  },
+  {
+   "uid": "dream_03_f08",
+   "item": "pink_flower",
+   "x": 3243,
+   "y": 575
+  },
+  {
+   "uid": "dream_03_f09",
+   "item": "pink_flower",
+   "x": 4052,
+   "y": 505
+  },
+  {
+   "uid": "dream_03_f10",
+   "item": "pink_flower",
+   "x": 4232,
+   "y": 435
+  },
+  {
+   "uid": "dream_03_letter",
+   "item": "love_letter",
+   "x": 4232,
+   "y": 425,
+   "on_collect": {
+    "dialogue": "letter_06",
+    "flags": [
+     "letter_06_found"
+    ]
+   }
+  },
+  {
+   "uid": "dream_03_star",
+   "item": "star_fragment",
+   "x": 4412,
+   "y": 355
+  },
+  {
+   "uid": "dream_03_f11",
+   "item": "pink_flower",
+   "x": 5516,
+   "y": 575
+  },
+  {
+   "uid": "dream_03_f12",
+   "item": "pink_flower",
+   "x": 5756,
+   "y": 575
+  },
+  {
+   "uid": "dream_03_f13",
+   "item": "pink_flower",
+   "x": 6480,
+   "y": 575
+  },
+  {
+   "uid": "dream_03_f14",
+   "item": "pink_flower",
+   "x": 6720,
+   "y": 575
+  },
+  {
+   "uid": "dream_03_f15",
+   "item": "pink_flower",
+   "x": 7317,
+   "y": 575
+  },
+  {
+   "uid": "dream_03_f16",
+   "item": "pink_flower",
+   "x": 7557,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_dream_03",
+   "type": "keeper",
+   "name": "Penjaga Kastil",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_dream_03"
+    }
+   ]
+  },
+  {
+   "id": "sign_dream_03",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_dream_03"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_dream_03_1",
+   "x": 2007,
+   "y": 620
+  },
+  {
+   "id": "cp_dream_03_2",
+   "x": 3867,
+   "y": 620
+  },
+  {
+   "id": "cp_dream_03_3",
+   "x": 6410,
+   "y": 620
+  },
+  {
+   "id": "cp_dream_03_4",
+   "x": 7237,
+   "y": 620
+  }
+ ],
+ "exit": {
+  "x": 7997,
+  "y": 620,
+  "next": "dream_04"
+ }
+}

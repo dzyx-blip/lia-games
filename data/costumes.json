@@ -1,0 +1,8 @@
+{
+  "pink_princess":  {"name": "Pink Princess",  "unlock": "Kostum awal",                 "tint": "ffffff"},
+  "flower_girl":    {"name": "Flower Girl",    "unlock": "Selesaikan Blossom Meadow",   "tint": "fff3c4"},
+  "lavender_dream": {"name": "Lavender Dream", "unlock": "Selesaikan Whimsy Forest",    "tint": "e4d6ff"},
+  "summer_lia":     {"name": "Summer Lia",     "unlock": "Selesaikan Sweet Seaside",    "tint": "d6f1ff"},
+  "starry_night":   {"name": "Starry Night",   "unlock": "Selesaikan Starlight Garden", "tint": "c9c4f5"},
+  "eternal_love":   {"name": "Eternal Love",   "unlock": "Tamatkan permainan",          "tint": "ffc4d6"}
+}

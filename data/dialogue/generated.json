@@ -1,0 +1,878 @@
+{
+ "intro_blossom_03": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Jalan setapak ini penuh bunga. Wanginya manis sekali."
+   }
+  ]
+ },
+ "npc_blossom_03": {
+  "lines": [
+   {
+    "speaker": "Kelinci Kecil",
+    "text": "Hati-hati di jurang, tapi tenang, di sini jatuh tidak sakit."
+   }
+  ]
+ },
+ "sign_blossom_03": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Lentera pink adalah checkpoint. Jatuh pun tidak apa-apa."
+   }
+  ]
+ },
+ "intro_blossom_04": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Kok banyak kelinci lalu-lalang? Semuanya kelihatan sibuk."
+   }
+  ]
+ },
+ "npc_blossom_04": {
+  "lines": [
+   {
+    "speaker": "Kelinci Kecil",
+    "text": "Hati-hati di jurang, tapi tenang, di sini jatuh tidak sakit."
+   }
+  ]
+ },
+ "sign_blossom_04": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Lentera pink adalah checkpoint. Jatuh pun tidak apa-apa."
+   }
+  ]
+ },
+ "intro_blossom_05": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Gerbang taman yang besar. Pasti ini jalan ke wilayah berikutnya."
+   }
+  ]
+ },
+ "npc_blossom_05": {
+  "lines": [
+   {
+    "speaker": "Kelinci Kecil",
+    "text": "Kamu lihat bunga yang pakai topi? Itu tetanggaku."
+   }
+  ]
+ },
+ "sign_blossom_05": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Lentera pink adalah checkpoint. Jatuh pun tidak apa-apa."
+   }
+  ]
+ },
+ "signpuz_blossom_05": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Tekan bunga ajaib berurutan: Lavender, Mint, Pink, Kuning."
+   },
+   {
+    "speaker": "Papan",
+    "text": "Salah urutan, bunganya mulai dari awal."
+   }
+  ]
+ },
+ "hint_blossom_05": {
+  "lines": [
+   {
+    "speaker": "",
+    "text": "Seekor burung kecil hinggap dan berkicau pelan..."
+   },
+   {
+    "speaker": "Burung",
+    "text": "Lavender, Mint, Pink, Kuning!"
+   }
+  ]
+ },
+ "intro_whimsy_01": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Hutannya bercahaya! Jamurnya seperti lampu tidur raksasa."
+   }
+  ]
+ },
+ "npc_whimsy_01": {
+  "lines": [
+   {
+    "speaker": "Peri Kecil",
+    "text": "Rahasia kecil: pohon lentera suka dipuji."
+   }
+  ]
+ },
+ "sign_whimsy_01": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Platform kecil sering menyimpan bunga atau bintang."
+   }
+  ]
+ },
+ "intro_whimsy_02": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Jamur-jamur ini empuk. Boleh dilompati, tidak ya?"
+   }
+  ]
+ },
+ "npc_whimsy_02": {
+  "lines": [
+   {
+    "speaker": "Peri Kecil",
+    "text": "Rahasia kecil: pohon lentera suka dipuji."
+   }
+  ]
+ },
+ "sign_whimsy_02": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Kalau buntu, coba lihat ke atas."
+   }
+  ]
+ },
+ "intro_whimsy_03": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Kristal kecil berkilau di mana-mana."
+   }
+  ]
+ },
+ "npc_whimsy_03": {
+  "lines": [
+   {
+    "speaker": "Peri Kecil",
+    "text": "Rahasia kecil: pohon lentera suka dipuji."
+   }
+  ]
+ },
+ "sign_whimsy_03": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Platform kecil sering menyimpan bunga atau bintang."
+   }
+  ]
+ },
+ "letter_02": {
+  "lines": [
+   {
+    "speaker": "",
+    "text": "Sebuah surat pink tergeletak di sana. Lia membukanya pelan-pelan."
+   },
+   {
+    "speaker": "Surat",
+    "text": "Untuk Lia. Hutan ini kubuat dari tempat-tempat yang bikin tenang. Semoga kamu merasa pulang."
+   }
+  ]
+ },
+ "intro_whimsy_04": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Ada yang mengintip dari balik pohon. Pemalu sekali."
+   }
+  ]
+ },
+ "npc_whimsy_04": {
+  "lines": [
+   {
+    "speaker": "Peri Kecil",
+    "text": "Cahaya jamur ini cuma menyala kalau ada yang tersenyum."
+   }
+  ]
+ },
+ "sign_whimsy_04": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Kalau buntu, coba lihat ke atas."
+   }
+  ]
+ },
+ "intro_whimsy_05": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Pohon besar penuh lentera. Seperti pohon yang sedang ulang tahun."
+   }
+  ]
+ },
+ "npc_whimsy_05": {
+  "lines": [
+   {
+    "speaker": "Peri Kecil",
+    "text": "Cahaya jamur ini cuma menyala kalau ada yang tersenyum."
+   }
+  ]
+ },
+ "sign_whimsy_05": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Kalau buntu, coba lihat ke atas."
+   }
+  ]
+ },
+ "signpuz_whimsy_05": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Tekan bunga ajaib berurutan: Lavender, Mint, Kuning, Pink."
+   },
+   {
+    "speaker": "Papan",
+    "text": "Salah urutan, bunganya mulai dari awal."
+   }
+  ]
+ },
+ "hint_whimsy_05": {
+  "lines": [
+   {
+    "speaker": "",
+    "text": "Seekor burung kecil hinggap dan berkicau pelan..."
+   },
+   {
+    "speaker": "Burung",
+    "text": "Lavender, Mint, Kuning, Pink!"
+   }
+  ]
+ },
+ "intro_seaside_01": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Ombaknya tenang dan pasirnya hangat. Aku suka tempat ini."
+   }
+  ]
+ },
+ "npc_seaside_01": {
+  "lines": [
+   {
+    "speaker": "Penduduk Desa",
+    "text": "Ombak hari ini sedang kalem. Biasanya dia cerewet."
+   }
+  ]
+ },
+ "sign_seaside_01": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Dermaga licin! Eh, tidak juga. Cuma goyang."
+   }
+  ]
+ },
+ "intro_seaside_02": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Dermaganya goyang-goyang. Pegangan, Lia!"
+   }
+  ]
+ },
+ "npc_seaside_02": {
+  "lines": [
+   {
+    "speaker": "Penduduk Desa",
+    "text": "Mercusuar sudah lama tidur. Semoga kamu bisa membangunkannya."
+   }
+  ]
+ },
+ "sign_seaside_02": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Dermaga licin! Eh, tidak juga. Cuma goyang."
+   }
+  ]
+ },
+ "intro_seaside_03": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Katanya ada kerang spesial di sekitar sini."
+   }
+  ]
+ },
+ "npc_seaside_03": {
+  "lines": [
+   {
+    "speaker": "Penduduk Desa",
+    "text": "Kerang di sini bisa mendengarkan curhat, lho."
+   }
+  ]
+ },
+ "sign_seaside_03": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Dermaga licin! Eh, tidak juga. Cuma goyang."
+   }
+  ]
+ },
+ "letter_03": {
+  "lines": [
+   {
+    "speaker": "",
+    "text": "Sebuah surat pink tergeletak di sana. Lia membukanya pelan-pelan."
+   },
+   {
+    "speaker": "Surat",
+    "text": "Untuk Lia. Kalau menemukan kerang spesial, simpan satu. Aku masih bersembunyi di balik semua kejutan ini."
+   }
+  ]
+ },
+ "intro_seaside_04": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Botol-botol pesan hanyut sampai ke tepi. Isinya apa ya?"
+   }
+  ]
+ },
+ "npc_seaside_04": {
+  "lines": [
+   {
+    "speaker": "Penduduk Desa",
+    "text": "Kerang di sini bisa mendengarkan curhat, lho."
+   }
+  ]
+ },
+ "sign_seaside_04": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Dermaga licin! Eh, tidak juga. Cuma goyang."
+   }
+  ]
+ },
+ "intro_seaside_05": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Mercusuarnya belum menyala. Waktunya turun tangan."
+   }
+  ]
+ },
+ "npc_seaside_05": {
+  "lines": [
+   {
+    "speaker": "Penduduk Desa",
+    "text": "Kerang di sini bisa mendengarkan curhat, lho."
+   }
+  ]
+ },
+ "sign_seaside_05": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Pecahan bintang biasanya ada di tempat yang tinggi."
+   }
+  ]
+ },
+ "signpuz_seaside_05": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Tekan bunga ajaib berurutan: Pink, Lavender, Mint, Kuning."
+   },
+   {
+    "speaker": "Papan",
+    "text": "Salah urutan, bunganya mulai dari awal."
+   }
+  ]
+ },
+ "hint_seaside_05": {
+  "lines": [
+   {
+    "speaker": "",
+    "text": "Seekor burung kecil hinggap dan berkicau pelan..."
+   },
+   {
+    "speaker": "Burung",
+    "text": "Pink, Lavender, Mint, Kuning!"
+   }
+  ]
+ },
+ "intro_cloudy_01": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Aku berjalan di atas awan! Jangan lihat ke bawah, jangan lihat ke bawah."
+   }
+  ]
+ },
+ "npc_cloudy_01": {
+  "lines": [
+   {
+    "speaker": "Burung Surat",
+    "text": "Aku membawa surat ke mana-mana, tapi sering salah awan."
+   }
+  ]
+ },
+ "sign_cloudy_01": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Tunggu sampai awan dekat, baru lompat."
+   }
+  ]
+ },
+ "intro_cloudy_02": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Anginnya berputar-putar. Rambutku jadi seperti semak."
+   }
+  ]
+ },
+ "npc_cloudy_02": {
+  "lines": [
+   {
+    "speaker": "Burung Surat",
+    "text": "Aku membawa surat ke mana-mana, tapi sering salah awan."
+   }
+  ]
+ },
+ "sign_cloudy_02": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Awan yang bergerak membawa kamu ikut serta."
+   }
+  ]
+ },
+ "intro_cloudy_03": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Jembatan awan ini kuat, tidak ya?"
+   }
+  ]
+ },
+ "npc_cloudy_03": {
+  "lines": [
+   {
+    "speaker": "Burung Surat",
+    "text": "Kalau pusing, lihat ke atas saja. Bintang tidak ikut goyang."
+   }
+  ]
+ },
+ "sign_cloudy_03": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Tunggu sampai awan dekat, baru lompat."
+   }
+  ]
+ },
+ "letter_04": {
+  "lines": [
+   {
+    "speaker": "",
+    "text": "Sebuah surat pink tergeletak di sana. Lia membukanya pelan-pelan."
+   },
+   {
+    "speaker": "Surat",
+    "text": "Untuk Lia. Tinggi sekali ya di sini? Tenang, aku sudah memasang pagar tak terlihat. Mungkin."
+   }
+  ]
+ },
+ "intro_cloudy_04": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Ruangan di balik awan ini kok terasa familiar."
+   }
+  ]
+ },
+ "npc_cloudy_04": {
+  "lines": [
+   {
+    "speaker": "Burung Surat",
+    "text": "Kalau pusing, lihat ke atas saja. Bintang tidak ikut goyang."
+   }
+  ]
+ },
+ "sign_cloudy_04": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Tunggu sampai awan dekat, baru lompat."
+   }
+  ]
+ },
+ "intro_cloudy_05": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Jalur bintang membentang sampai ke taman malam."
+   }
+  ]
+ },
+ "npc_cloudy_05": {
+  "lines": [
+   {
+    "speaker": "Burung Surat",
+    "text": "Aku membawa surat ke mana-mana, tapi sering salah awan."
+   }
+  ]
+ },
+ "sign_cloudy_05": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Awan yang bergerak membawa kamu ikut serta."
+   }
+  ]
+ },
+ "signpuz_cloudy_05": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Tekan bunga ajaib berurutan: Kuning, Pink, Mint, Lavender."
+   },
+   {
+    "speaker": "Papan",
+    "text": "Salah urutan, bunganya mulai dari awal."
+   }
+  ]
+ },
+ "hint_cloudy_05": {
+  "lines": [
+   {
+    "speaker": "",
+    "text": "Seekor burung kecil hinggap dan berkicau pelan..."
+   },
+   {
+    "speaker": "Burung",
+    "text": "Kuning, Pink, Mint, Lavender!"
+   }
+  ]
+ },
+ "intro_starlight_01": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Taman di malam hari. Bunganya menyala sendiri!"
+   }
+  ]
+ },
+ "npc_starlight_01": {
+  "lines": [
+   {
+    "speaker": "Penjaga Menara",
+    "text": "Kamu sudah sejauh ini. Orang yang menunggumu pasti bangga."
+   }
+  ]
+ },
+ "sign_starlight_01": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Teka-teki besar menunggu di ujung taman."
+   }
+  ]
+ },
+ "intro_starlight_02": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Bunga bercahaya ini mengikutiku. Lucu sekali."
+   }
+  ]
+ },
+ "npc_starlight_02": {
+  "lines": [
+   {
+    "speaker": "Penjaga Menara",
+    "text": "Bintang-bintang di sini pemalu, jadi kamu harus sabar."
+   }
+  ]
+ },
+ "sign_starlight_02": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Teka-teki besar menunggu di ujung taman."
+   }
+  ]
+ },
+ "intro_starlight_03": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Tujuh pecahan bintang tersebar di sini. Ayo kita kumpulkan."
+   }
+  ]
+ },
+ "npc_starlight_03": {
+  "lines": [
+   {
+    "speaker": "Penjaga Menara",
+    "text": "Menara itu butuh pecahan dari seluruh dunia."
+   }
+  ]
+ },
+ "sign_starlight_03": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Teka-teki besar menunggu di ujung taman."
+   }
+  ]
+ },
+ "letter_05": {
+  "lines": [
+   {
+    "speaker": "",
+    "text": "Sebuah surat pink tergeletak di sana. Lia membukanya pelan-pelan."
+   },
+   {
+    "speaker": "Surat",
+    "text": "Untuk Lia. Orang yang membuat dunia ini suka bikin level tapi lupa menghitung loncatan. Kalau ada lompatan mustahil, itu salahku."
+   }
+  ]
+ },
+ "intro_starlight_04": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Ada jalan tersembunyi di balik semak bercahaya."
+   }
+  ]
+ },
+ "npc_starlight_04": {
+  "lines": [
+   {
+    "speaker": "Penjaga Menara",
+    "text": "Bintang-bintang di sini pemalu, jadi kamu harus sabar."
+   }
+  ]
+ },
+ "sign_starlight_04": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Bunga bercahaya menunjuk arah yang benar."
+   }
+  ]
+ },
+ "intro_starlight_05": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Menara bintang menjulang tinggi. Saatnya menyalakannya."
+   }
+  ]
+ },
+ "npc_starlight_05": {
+  "lines": [
+   {
+    "speaker": "Penjaga Menara",
+    "text": "Bintang-bintang di sini pemalu, jadi kamu harus sabar."
+   }
+  ]
+ },
+ "sign_starlight_05": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Teka-teki besar menunggu di ujung taman."
+   }
+  ]
+ },
+ "signpuz_starlight_05": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Tekan bunga ajaib berurutan: Kuning, Lavender, Mint, Pink."
+   },
+   {
+    "speaker": "Papan",
+    "text": "Salah urutan, bunganya mulai dari awal."
+   }
+  ]
+ },
+ "hint_starlight_05": {
+  "lines": [
+   {
+    "speaker": "",
+    "text": "Seekor burung kecil hinggap dan berkicau pelan..."
+   },
+   {
+    "speaker": "Burung",
+    "text": "Kuning, Lavender, Mint, Pink!"
+   }
+  ]
+ },
+ "intro_dream_01": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Kastilnya megah sekali. Pintunya besar dan berwarna pink."
+   }
+  ]
+ },
+ "npc_dream_01": {
+  "lines": [
+   {
+    "speaker": "Penjaga Kastil",
+    "text": "Kastil ini lebih besar dari kelihatannya. Dan lebih berisik di dalam."
+   }
+  ]
+ },
+ "sign_dream_01": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Hampir sampai. Nikmati setiap lorong."
+   }
+  ]
+ },
+ "intro_dream_02": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Setiap lorong terasa seperti kenangan."
+   }
+  ]
+ },
+ "npc_dream_02": {
+  "lines": [
+   {
+    "speaker": "Penjaga Kastil",
+    "text": "Kalau kamu dengar langkah kaki tersandung, pura-pura tidak tahu ya."
+   }
+  ]
+ },
+ "sign_dream_02": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Hampir sampai. Nikmati setiap lorong."
+   }
+  ]
+ },
+ "intro_dream_03": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Lorong ini penuh bingkai kecil. Aku mengenali beberapa isinya."
+   }
+  ]
+ },
+ "npc_dream_03": {
+  "lines": [
+   {
+    "speaker": "Penjaga Kastil",
+    "text": "Kastil ini lebih besar dari kelihatannya. Dan lebih berisik di dalam."
+   }
+  ]
+ },
+ "sign_dream_03": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Hampir sampai. Nikmati setiap lorong."
+   }
+  ]
+ },
+ "letter_06": {
+  "lines": [
+   {
+    "speaker": "",
+    "text": "Sebuah surat pink tergeletak di sana. Lia membukanya pelan-pelan."
+   },
+   {
+    "speaker": "Surat",
+    "text": "Untuk Lia. Sedikit lagi. Di ujung kastil ada ruangan kecil. Jangan kaget kalau ada semak yang bergoyang."
+   }
+  ]
+ },
+ "intro_dream_04": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Sedikit lagi. Jantungku berdebar kencang."
+   }
+  ]
+ },
+ "npc_dream_04": {
+  "lines": [
+   {
+    "speaker": "Penjaga Kastil",
+    "text": "Kalau kamu dengar langkah kaki tersandung, pura-pura tidak tahu ya."
+   }
+  ]
+ },
+ "sign_dream_04": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Hampir sampai. Nikmati setiap lorong."
+   }
+  ]
+ },
+ "intro_dream_05": {
+  "lines": [
+   {
+    "speaker": "Lia",
+    "text": "Pintu terakhir. Apa pun di baliknya, aku siap."
+   }
+  ]
+ },
+ "npc_dream_05": {
+  "lines": [
+   {
+    "speaker": "Penjaga Kastil",
+    "text": "Kalau kamu dengar langkah kaki tersandung, pura-pura tidak tahu ya."
+   }
+  ]
+ },
+ "sign_dream_05": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Semua kenangan di sini dibuat dengan sepenuh hati."
+   }
+  ]
+ },
+ "signpuz_dream_05": {
+  "lines": [
+   {
+    "speaker": "Papan",
+    "text": "Tekan bunga ajaib berurutan: Lavender, Kuning, Mint, Pink."
+   },
+   {
+    "speaker": "Papan",
+    "text": "Salah urutan, bunganya mulai dari awal."
+   }
+  ]
+ },
+ "hint_dream_05": {
+  "lines": [
+   {
+    "speaker": "",
+    "text": "Seekor burung kecil hinggap dan berkicau pelan..."
+   },
+   {
+    "speaker": "Burung",
+    "text": "Lavender, Kuning, Mint, Pink!"
+   }
+  ]
+ }
+}

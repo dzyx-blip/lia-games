@@ -1,0 +1,44 @@
+# Build APK debug dengan GitHub Actions. CATATAN: workflow ini belum pernah dijalankan;
+# periksa log run pertama dan sesuaikan jika perlu (lihat docs/ANDROID_BUILD.md).
+name: Build LIA APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: barichello/godot-ci:4.3
+    env:
+      GODOT_ANDROID_KEYSTORE_DEBUG_PATH: /root/debug.keystore
+      GODOT_ANDROID_KEYSTORE_DEBUG_USER: androiddebugkey
+      GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD: android
+    steps:
+      - uses: actions/checkout@v4
+      - name: Siapkan template ekspor dan editor settings
+        run: |
+          mkdir -p ~/.local/share/godot/export_templates ~/.config/godot
+          mv /root/.local/share/godot/export_templates/4.3.stable ~/.local/share/godot/export_templates/ || true
+          keytool -genkeypair -v -keystore /root/debug.keystore -storepass android -alias androiddebugkey \
+            -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+          cat > ~/.config/godot/editor_settings-4.3.tres <<EOS
+          [gd_resource type="EditorSettings" format=3]
+          [resource]
+          export/android/android_sdk_path = "/usr/lib/android-sdk"
+          export/android/java_sdk_path = "/usr/lib/jvm/java-17-openjdk-amd64"
+          EOS
+      - name: Jalankan validasi data dan uji asap
+        run: |
+          python3 tools/check_levels.py
+          godot --headless --path . --import
+          godot --headless --path . res://tools/smoke_test.tscn
+      - name: Ekspor APK debug
+        run: |
+          mkdir -p build
+          godot --headless --path . --export-debug "Android Debug" build/lia-debug.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lia-debug-apk
+          path: build/lia-debug.apk

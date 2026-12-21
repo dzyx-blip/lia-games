@@ -1,0 +1,41 @@
+{
+  "id": "blossom_02",
+  "name": "Rumah Kecil",
+  "world": "blossom",
+  "music": "blossom",
+  "background": "meadow",
+  "bounds": {"width": 3000, "height": 720, "death_y": 900},
+  "spawn": [100, 620],
+  "intro_dialogue": "w1_l2_intro",
+  "quests": ["q_w1_l2"],
+  "platforms": [
+    {"x": 0,    "y": 620, "w": 900,  "h": 160, "kind": "ground"},
+    {"x": 1040, "y": 620, "w": 900,  "h": 160, "kind": "ground"},
+    {"x": 2080, "y": 620, "w": 920,  "h": 160, "kind": "ground"},
+    {"x": 500,  "y": 540, "w": 180,  "h": 24,  "kind": "float"},
+    {"x": 760,  "y": 470, "w": 180,  "h": 24,  "kind": "float"},
+    {"x": 1300, "y": 540, "w": 180,  "h": 24,  "kind": "float"},
+    {"x": 1560, "y": 470, "w": 180,  "h": 24,  "kind": "float"},
+    {"x": 1820, "y": 400, "w": 180,  "h": 24,  "kind": "float"}
+  ],
+  "collectibles": [
+    {"uid": "b02_f01", "item": "pink_flower", "x": 300,  "y": 575},
+    {"uid": "b02_f02", "item": "pink_flower", "x": 590,  "y": 495},
+    {"uid": "b02_f03", "item": "pink_flower", "x": 850,  "y": 425},
+    {"uid": "b02_f04", "item": "pink_flower", "x": 970,  "y": 480},
+    {"uid": "b02_f05", "item": "pink_flower", "x": 1390, "y": 495},
+    {"uid": "b02_f06", "item": "pink_flower", "x": 1650, "y": 425},
+    {"uid": "b02_f07", "item": "pink_flower", "x": 2400, "y": 575},
+    {"uid": "b02_star", "item": "star_fragment", "x": 1910, "y": 355},
+    {"uid": "b02_memory", "item": "memory_piece", "x": 2600, "y": 575}
+  ],
+  "npcs": [
+    {"id": "little_house", "type": "sign", "name": "Rumah Kecil", "x": 2300, "y": 620,
+     "rules": [{"dialogue": "little_house", "set_flags": ["little_house_found"]}]}
+  ],
+  "checkpoints": [
+    {"id": "cp_b02_1", "x": 1100, "y": 620}
+  ],
+  "exit": {"x": 2850, "y": 620, "next": "blossom_03",
+           "requires_flags": ["little_house_found"], "locked_dialogue": "gate_locked_house"}
+}

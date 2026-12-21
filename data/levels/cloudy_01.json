@@ -1,0 +1,259 @@
+{
+ "id": "cloudy_01",
+ "name": "Pulau Awan",
+ "world": "cloudy",
+ "music": "cloudy",
+ "background": "clouds",
+ "bounds": {
+  "width": 7541,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_cloudy_01",
+ "quests": [
+  "q_cloudy_01_star"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 790,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 206,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 1206,
+   "y": 620,
+   "w": 691,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1927,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 213,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 2350,
+   "y": 620,
+   "w": 693,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3193,
+   "y": 620,
+   "w": 1078,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3413,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3593,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3773,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4410,
+   "y": 620,
+   "w": 1002,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 4630,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4810,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4990,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 5442,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 145,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 5797,
+   "y": 620,
+   "w": 610,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 6541,
+   "y": 620,
+   "w": 1000,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "cloudy_01_f01",
+   "item": "pink_flower",
+   "x": 180,
+   "y": 575
+  },
+  {
+   "uid": "cloudy_01_f02",
+   "item": "pink_flower",
+   "x": 420,
+   "y": 575
+  },
+  {
+   "uid": "cloudy_01_f03",
+   "item": "pink_flower",
+   "x": 2530,
+   "y": 575
+  },
+  {
+   "uid": "cloudy_01_f04",
+   "item": "pink_flower",
+   "x": 2770,
+   "y": 575
+  },
+  {
+   "uid": "cloudy_01_f05",
+   "item": "pink_flower",
+   "x": 3488,
+   "y": 505
+  },
+  {
+   "uid": "cloudy_01_f06",
+   "item": "pink_flower",
+   "x": 3668,
+   "y": 435
+  },
+  {
+   "uid": "cloudy_01_star",
+   "item": "star_fragment",
+   "x": 3848,
+   "y": 355
+  },
+  {
+   "uid": "cloudy_01_f07",
+   "item": "pink_flower",
+   "x": 4705,
+   "y": 505
+  },
+  {
+   "uid": "cloudy_01_f08",
+   "item": "pink_flower",
+   "x": 4885,
+   "y": 435
+  },
+  {
+   "uid": "cloudy_01_f09",
+   "item": "pink_flower",
+   "x": 6217,
+   "y": 575
+  },
+  {
+   "uid": "cloudy_01_f10",
+   "item": "pink_flower",
+   "x": 6721,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_cloudy_01",
+   "type": "bird",
+   "name": "Burung Surat",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_cloudy_01"
+    }
+   ]
+  },
+  {
+   "id": "sign_cloudy_01",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_cloudy_01"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_cloudy_01_1",
+   "x": 2460,
+   "y": 620
+  },
+  {
+   "id": "cp_cloudy_01_2",
+   "x": 4520,
+   "y": 620
+  },
+  {
+   "id": "cp_cloudy_01_3",
+   "x": 6641,
+   "y": 620
+  }
+ ],
+ "exit": {
+  "x": 7401,
+  "y": 620,
+  "next": "cloudy_02"
+ }
+}

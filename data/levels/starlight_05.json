@@ -1,0 +1,330 @@
+{
+ "id": "starlight_05",
+ "name": "Menara Bintang",
+ "world": "starlight",
+ "music": "starlight",
+ "background": "night",
+ "bounds": {
+  "width": 9165,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_starlight_05",
+ "quests": [
+  "q_starlight_05_star",
+  "q_starlight_05_puzzle"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 790,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 230,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 1230,
+   "y": 620,
+   "w": 746,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2139,
+   "y": 620,
+   "w": 742,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2976,
+   "y": 560,
+   "w": 170,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3242,
+   "y": 620,
+   "w": 705,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 4074,
+   "y": 620,
+   "w": 1024,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 4294,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4474,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4654,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 5128,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 216,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 5554,
+   "y": 620,
+   "w": 655,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 6326,
+   "y": 620,
+   "w": 649,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 7153,
+   "y": 620,
+   "w": 538,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 7815,
+   "y": 620,
+   "w": 1350,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "starlight_05_f01",
+   "item": "pink_flower",
+   "x": 180,
+   "y": 575
+  },
+  {
+   "uid": "starlight_05_f02",
+   "item": "pink_flower",
+   "x": 420,
+   "y": 575
+  },
+  {
+   "uid": "starlight_05_f03",
+   "item": "pink_flower",
+   "x": 2319,
+   "y": 575
+  },
+  {
+   "uid": "starlight_05_f04",
+   "item": "pink_flower",
+   "x": 2559,
+   "y": 575
+  },
+  {
+   "uid": "starlight_05_f05",
+   "item": "pink_flower",
+   "x": 3061,
+   "y": 515
+  },
+  {
+   "uid": "starlight_05_f06",
+   "item": "pink_flower",
+   "x": 3422,
+   "y": 575
+  },
+  {
+   "uid": "starlight_05_f07",
+   "item": "pink_flower",
+   "x": 3662,
+   "y": 575
+  },
+  {
+   "uid": "starlight_05_f08",
+   "item": "pink_flower",
+   "x": 4369,
+   "y": 505
+  },
+  {
+   "uid": "starlight_05_f09",
+   "item": "pink_flower",
+   "x": 4549,
+   "y": 435
+  },
+  {
+   "uid": "starlight_05_star",
+   "item": "star_fragment",
+   "x": 4729,
+   "y": 355
+  },
+  {
+   "uid": "starlight_05_f10",
+   "item": "pink_flower",
+   "x": 5734,
+   "y": 575
+  },
+  {
+   "uid": "starlight_05_f11",
+   "item": "pink_flower",
+   "x": 5974,
+   "y": 575
+  },
+  {
+   "uid": "starlight_05_f12",
+   "item": "pink_flower",
+   "x": 8235,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_starlight_05",
+   "type": "keeper",
+   "name": "Penjaga Menara",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_starlight_05"
+    }
+   ]
+  },
+  {
+   "id": "sign_starlight_05",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_starlight_05"
+    }
+   ]
+  },
+  {
+   "id": "sign_puz_starlight_05",
+   "type": "sign",
+   "name": "Papan",
+   "x": 7955,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "signpuz_starlight_05"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_starlight_05_1",
+   "x": 2249,
+   "y": 620
+  },
+  {
+   "id": "cp_starlight_05_2",
+   "x": 4184,
+   "y": 620
+  },
+  {
+   "id": "cp_starlight_05_3",
+   "x": 6436,
+   "y": 620
+  },
+  {
+   "id": "cp_starlight_05_4",
+   "x": 7915,
+   "y": 620
+  }
+ ],
+ "puzzle": {
+  "id": "puzzle_starlight_05",
+  "order": [
+   "yellow",
+   "lavender",
+   "mint",
+   "pink"
+  ],
+  "solved_flag": "solved_starlight_05",
+  "hint_dialogue": "hint_starlight_05",
+  "hint_after_fails": 3,
+  "switches": [
+   {
+    "color": "pink",
+    "x": 8115,
+    "y": 620
+   },
+   {
+    "color": "lavender",
+    "x": 8245,
+    "y": 620
+   },
+   {
+    "color": "yellow",
+    "x": 8375,
+    "y": 620
+   },
+   {
+    "color": "mint",
+    "x": 8505,
+    "y": 620
+   }
+  ]
+ },
+ "gates": [
+  {
+   "id": "gate_starlight_05",
+   "x": 8675,
+   "y": 420,
+   "w": 36,
+   "h": 200,
+   "opens_on_flag": "solved_starlight_05"
+  }
+ ],
+ "exit": {
+  "x": 9025,
+  "y": 620,
+  "next": "dream_01",
+  "requires_flags": [
+   "solved_starlight_05"
+  ],
+  "locked_dialogue": "gate_locked",
+  "requires_items": {
+   "star_fragment": 21
+  }
+ }
+}

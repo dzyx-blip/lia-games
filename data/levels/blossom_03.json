@@ -1,0 +1,202 @@
+{
+ "id": "blossom_03",
+ "name": "Jalan Setapak Bunga",
+ "world": "blossom",
+ "music": "blossom",
+ "background": "meadow",
+ "bounds": {
+  "width": 5754,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_blossom_03",
+ "quests": [
+  "q_blossom_03_star"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 874,
+   "y": 620,
+   "w": 765,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1715,
+   "y": 560,
+   "w": 170,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 1962,
+   "y": 620,
+   "w": 665,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2749,
+   "y": 620,
+   "w": 956,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2969,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3149,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3329,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3847,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 4754,
+   "y": 620,
+   "w": 1000,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "blossom_03_f01",
+   "item": "pink_flower",
+   "x": 180,
+   "y": 575
+  },
+  {
+   "uid": "blossom_03_f02",
+   "item": "pink_flower",
+   "x": 1054,
+   "y": 575
+  },
+  {
+   "uid": "blossom_03_f03",
+   "item": "pink_flower",
+   "x": 1800,
+   "y": 515
+  },
+  {
+   "uid": "blossom_03_f04",
+   "item": "pink_flower",
+   "x": 2142,
+   "y": 575
+  },
+  {
+   "uid": "blossom_03_f05",
+   "item": "pink_flower",
+   "x": 3044,
+   "y": 505
+  },
+  {
+   "uid": "blossom_03_f06",
+   "item": "pink_flower",
+   "x": 3224,
+   "y": 435
+  },
+  {
+   "uid": "blossom_03_star",
+   "item": "star_fragment",
+   "x": 3404,
+   "y": 355
+  },
+  {
+   "uid": "blossom_03_f07",
+   "item": "pink_flower",
+   "x": 4027,
+   "y": 575
+  },
+  {
+   "uid": "blossom_03_f08",
+   "item": "pink_flower",
+   "x": 4267,
+   "y": 575
+  },
+  {
+   "uid": "blossom_03_f09",
+   "item": "pink_flower",
+   "x": 5174,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_blossom_03",
+   "type": "rabbit",
+   "name": "Kelinci Kecil",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_blossom_03"
+    }
+   ]
+  },
+  {
+   "id": "sign_blossom_03",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_blossom_03"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_blossom_03_1",
+   "x": 2072,
+   "y": 620
+  },
+  {
+   "id": "cp_blossom_03_2",
+   "x": 3957,
+   "y": 620
+  },
+  {
+   "id": "cp_blossom_03_3",
+   "x": 4854,
+   "y": 620
+  }
+ ],
+ "exit": {
+  "x": 5614,
+  "y": 620,
+  "next": "blossom_04"
+ }
+}

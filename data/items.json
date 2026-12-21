@@ -1,0 +1,7 @@
+{
+  "pink_flower":  {"name": "Bunga Pink",    "desc": "Bunga lembut dari Dreamland. Bisa ditukar dengan dekorasi dan kostum sederhana."},
+  "star_fragment": {"name": "Pecahan Bintang", "desc": "Pecahan cahaya bintang yang membuka gerbang antarwilayah."},
+  "love_letter":  {"name": "Surat Rahasia", "desc": "Surat dari seseorang yang diam-diam menyiapkan dunia ini."},
+  "memory_piece": {"name": "Potongan Kenangan", "desc": "Kepingan kenangan kecil. Kumpulkan untuk membuka galeri."},
+  "golden_heart": {"name": "Hati Emas",     "desc": "Item langka untuk bonus kosmetik dan adegan opsional."}
+}

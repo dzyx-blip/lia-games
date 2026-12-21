@@ -1,0 +1,314 @@
+{
+ "id": "whimsy_05",
+ "name": "Pohon Lentera",
+ "world": "whimsy",
+ "music": "whimsy",
+ "background": "forest",
+ "bounds": {
+  "width": 7301,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_whimsy_05",
+ "quests": [
+  "q_whimsy_05_star",
+  "q_whimsy_05_puzzle"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 892,
+   "y": 620,
+   "w": 1082,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1112,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 1292,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 1472,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 2107,
+   "y": 620,
+   "w": 616,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 2874,
+   "y": 620,
+   "w": 978,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3094,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3274,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 3454,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4011,
+   "y": 620,
+   "w": 1115,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 4231,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4411,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4591,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 5241,
+   "y": 620,
+   "w": 598,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 5951,
+   "y": 620,
+   "w": 1350,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "whimsy_05_f01",
+   "item": "pink_flower",
+   "x": 1187,
+   "y": 505
+  },
+  {
+   "uid": "whimsy_05_f02",
+   "item": "pink_flower",
+   "x": 1367,
+   "y": 435
+  },
+  {
+   "uid": "whimsy_05_f03",
+   "item": "pink_flower",
+   "x": 2287,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_05_f04",
+   "item": "pink_flower",
+   "x": 2527,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_05_f05",
+   "item": "pink_flower",
+   "x": 3169,
+   "y": 505
+  },
+  {
+   "uid": "whimsy_05_f06",
+   "item": "pink_flower",
+   "x": 3349,
+   "y": 435
+  },
+  {
+   "uid": "whimsy_05_star",
+   "item": "star_fragment",
+   "x": 3529,
+   "y": 355
+  },
+  {
+   "uid": "whimsy_05_f07",
+   "item": "pink_flower",
+   "x": 4306,
+   "y": 505
+  },
+  {
+   "uid": "whimsy_05_f08",
+   "item": "pink_flower",
+   "x": 4486,
+   "y": 435
+  },
+  {
+   "uid": "whimsy_05_f09",
+   "item": "pink_flower",
+   "x": 5661,
+   "y": 575
+  },
+  {
+   "uid": "whimsy_05_f10",
+   "item": "pink_flower",
+   "x": 6371,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_whimsy_05",
+   "type": "fairy",
+   "name": "Peri Kecil",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_whimsy_05"
+    }
+   ]
+  },
+  {
+   "id": "sign_whimsy_05",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_whimsy_05"
+    }
+   ]
+  },
+  {
+   "id": "sign_puz_whimsy_05",
+   "type": "sign",
+   "name": "Papan",
+   "x": 6091,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "signpuz_whimsy_05"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_whimsy_05_1",
+   "x": 2217,
+   "y": 620
+  },
+  {
+   "id": "cp_whimsy_05_2",
+   "x": 4121,
+   "y": 620
+  },
+  {
+   "id": "cp_whimsy_05_3",
+   "x": 6051,
+   "y": 620
+  }
+ ],
+ "puzzle": {
+  "id": "puzzle_whimsy_05",
+  "order": [
+   "lavender",
+   "mint",
+   "yellow",
+   "pink"
+  ],
+  "solved_flag": "solved_whimsy_05",
+  "hint_dialogue": "hint_whimsy_05",
+  "hint_after_fails": 3,
+  "switches": [
+   {
+    "color": "mint",
+    "x": 6251,
+    "y": 620
+   },
+   {
+    "color": "pink",
+    "x": 6381,
+    "y": 620
+   },
+   {
+    "color": "lavender",
+    "x": 6511,
+    "y": 620
+   },
+   {
+    "color": "yellow",
+    "x": 6641,
+    "y": 620
+   }
+  ]
+ },
+ "gates": [
+  {
+   "id": "gate_whimsy_05",
+   "x": 6811,
+   "y": 420,
+   "w": 36,
+   "h": 200,
+   "opens_on_flag": "solved_whimsy_05"
+  }
+ ],
+ "exit": {
+  "x": 7161,
+  "y": 620,
+  "next": "seaside_01",
+  "requires_flags": [
+   "solved_whimsy_05"
+  ],
+  "locked_dialogue": "gate_locked",
+  "requires_items": {
+   "star_fragment": 8
+  }
+ }
+}

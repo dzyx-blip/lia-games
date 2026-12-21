@@ -1,0 +1,261 @@
+{
+ "id": "dream_02",
+ "name": "Lorong Kenangan",
+ "world": "dream",
+ "music": "dream",
+ "background": "castle",
+ "bounds": {
+  "width": 7831,
+  "height": 720,
+  "death_y": 900
+ },
+ "spawn": [
+  120,
+  620
+ ],
+ "intro_dialogue": "intro_dream_02",
+ "quests": [
+  "q_dream_02_star"
+ ],
+ "platforms": [
+  {
+   "x": 0,
+   "y": 620,
+   "w": 760,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 939,
+   "y": 620,
+   "w": 956,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 1159,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 1339,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 1519,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 1925,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 236,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 2371,
+   "y": 620,
+   "w": 532,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3085,
+   "y": 620,
+   "w": 716,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 3951,
+   "y": 620,
+   "w": 961,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 4171,
+   "y": 550,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4351,
+   "y": 480,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 4531,
+   "y": 410,
+   "w": 150,
+   "h": 24,
+   "kind": "float"
+  },
+  {
+   "x": 5062,
+   "y": 620,
+   "w": 524,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 5616,
+   "y": 560,
+   "w": 180,
+   "h": 24,
+   "kind": "moving",
+   "dx": 156,
+   "dy": 0,
+   "speed": 90
+  },
+  {
+   "x": 5982,
+   "y": 620,
+   "w": 705,
+   "h": 160,
+   "kind": "ground"
+  },
+  {
+   "x": 6831,
+   "y": 620,
+   "w": 1000,
+   "h": 160,
+   "kind": "ground"
+  }
+ ],
+ "collectibles": [
+  {
+   "uid": "dream_02_f01",
+   "item": "pink_flower",
+   "x": 180,
+   "y": 575
+  },
+  {
+   "uid": "dream_02_f02",
+   "item": "pink_flower",
+   "x": 420,
+   "y": 575
+  },
+  {
+   "uid": "dream_02_f03",
+   "item": "pink_flower",
+   "x": 1234,
+   "y": 505
+  },
+  {
+   "uid": "dream_02_f04",
+   "item": "pink_flower",
+   "x": 1414,
+   "y": 435
+  },
+  {
+   "uid": "dream_02_f05",
+   "item": "pink_flower",
+   "x": 4246,
+   "y": 505
+  },
+  {
+   "uid": "dream_02_f06",
+   "item": "pink_flower",
+   "x": 4426,
+   "y": 435
+  },
+  {
+   "uid": "dream_02_star",
+   "item": "star_fragment",
+   "x": 4606,
+   "y": 355
+  },
+  {
+   "uid": "dream_02_f07",
+   "item": "pink_flower",
+   "x": 6402,
+   "y": 575
+  },
+  {
+   "uid": "dream_02_f08",
+   "item": "pink_flower",
+   "x": 7011,
+   "y": 575
+  },
+  {
+   "uid": "dream_02_f09",
+   "item": "pink_flower",
+   "x": 7251,
+   "y": 575
+  },
+  {
+   "uid": "dream_02_memory",
+   "item": "memory_piece",
+   "x": 7151,
+   "y": 575
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_dream_02",
+   "type": "keeper",
+   "name": "Penjaga Kastil",
+   "x": 440,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "npc_dream_02"
+    }
+   ]
+  },
+  {
+   "id": "sign_dream_02",
+   "type": "sign",
+   "name": "Papan",
+   "x": 270,
+   "y": 620,
+   "rules": [
+    {
+     "dialogue": "sign_dream_02"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_dream_02_1",
+   "x": 2481,
+   "y": 620
+  },
+  {
+   "id": "cp_dream_02_2",
+   "x": 4061,
+   "y": 620
+  },
+  {
+   "id": "cp_dream_02_3",
+   "x": 6092,
+   "y": 620
+  },
+  {
+   "id": "cp_dream_02_4",
+   "x": 6931,
+   "y": 620
+  }
+ ],
+ "exit": {
+  "x": 7691,
+  "y": 620,
+  "next": "dream_03"
+ }
+}

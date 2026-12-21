@@ -1,0 +1,73 @@
+{
+  "id": "blossom_01",
+  "name": "Selamat Datang",
+  "world": "blossom",
+  "music": "blossom",
+  "background": "meadow",
+  "bounds": {"width": 3800, "height": 720, "death_y": 900},
+  "spawn": [120, 620],
+  "intro_dialogue": "w1_intro",
+  "quests": ["q_w1_mochi", "q_w1_letter", "q_w1_gate"],
+  "platforms": [
+    {"x": 0,    "y": 620, "w": 1500, "h": 160, "kind": "ground"},
+    {"x": 1640, "y": 620, "w": 2160, "h": 160, "kind": "ground"},
+    {"x": 600,  "y": 540, "w": 160,  "h": 24,  "kind": "float"},
+    {"x": 830,  "y": 470, "w": 160,  "h": 24,  "kind": "float"},
+    {"x": 1060, "y": 540, "w": 160,  "h": 24,  "kind": "float"},
+    {"x": 2100, "y": 540, "w": 200,  "h": 24,  "kind": "float"},
+    {"x": 2380, "y": 470, "w": 200,  "h": 24,  "kind": "float"}
+  ],
+  "collectibles": [
+    {"uid": "b01_f01", "item": "pink_flower", "x": 300,  "y": 575},
+    {"uid": "b01_f02", "item": "pink_flower", "x": 520,  "y": 575},
+    {"uid": "b01_f03", "item": "pink_flower", "x": 680,  "y": 495},
+    {"uid": "b01_f04", "item": "pink_flower", "x": 910,  "y": 425},
+    {"uid": "b01_f05", "item": "pink_flower", "x": 1100, "y": 495},
+    {"uid": "b01_f06", "item": "pink_flower", "x": 1400, "y": 575},
+    {"uid": "b01_f07", "item": "pink_flower", "x": 1570, "y": 480},
+    {"uid": "b01_f08", "item": "pink_flower", "x": 1900, "y": 575},
+    {"uid": "b01_f09", "item": "pink_flower", "x": 2200, "y": 495},
+    {"uid": "b01_f10", "item": "pink_flower", "x": 2480, "y": 425},
+    {"uid": "b01_f11", "item": "pink_flower", "x": 3150, "y": 575},
+    {"uid": "b01_f12", "item": "pink_flower", "x": 3320, "y": 575},
+    {"uid": "b01_letter", "item": "love_letter", "x": 1180, "y": 495,
+     "on_collect": {"dialogue": "letter_01", "flags": ["letter_1_found"]}},
+    {"uid": "b01_star", "item": "star_fragment", "x": 3220, "y": 520}
+  ],
+  "npcs": [
+    {"id": "sign_move", "type": "sign", "name": "Papan", "x": 260, "y": 620,
+     "rules": [{"dialogue": "sign_move"}]},
+    {"id": "mochi", "type": "rabbit", "name": "Mochi", "x": 430, "y": 620,
+     "rules": [
+       {"dialogue": "mochi_after",   "if": {"flags": ["mochi_helped"]}},
+       {"dialogue": "mochi_thanks",  "if": {"flags": ["met_mochi"], "items": {"pink_flower": 10}},
+        "set_flags": ["mochi_helped"]},
+       {"dialogue": "mochi_waiting", "if": {"flags": ["met_mochi"]}},
+       {"dialogue": "mochi_intro",   "set_flags": ["met_mochi"]}
+     ]},
+    {"id": "sign_jump", "type": "sign", "name": "Papan", "x": 1400, "y": 620,
+     "rules": [{"dialogue": "sign_jump"}]},
+    {"id": "sign_puzzle", "type": "sign", "name": "Papan", "x": 2540, "y": 620,
+     "rules": [{"dialogue": "sign_puzzle"}]}
+  ],
+  "checkpoints": [
+    {"id": "cp_b01_1", "x": 1760, "y": 620}
+  ],
+  "gates": [
+    {"id": "garden_gate", "x": 2990, "y": 420, "w": 36, "h": 200, "opens_on_flag": "garden_gate_open"}
+  ],
+  "puzzle": {
+    "id": "garden_puzzle",
+    "order": ["pink", "lavender", "yellow"],
+    "solved_flag": "garden_gate_open",
+    "hint_dialogue": "puzzle_hint",
+    "hint_after_fails": 3,
+    "switches": [
+      {"color": "lavender", "x": 2680, "y": 620},
+      {"color": "yellow",   "x": 2780, "y": 620},
+      {"color": "pink",     "x": 2880, "y": 620}
+    ]
+  },
+  "exit": {"x": 3600, "y": 620, "next": "blossom_02",
+           "requires_flags": ["garden_gate_open"], "locked_dialogue": "gate_locked"}
+}
